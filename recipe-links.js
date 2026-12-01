@@ -69,6 +69,10 @@ const RECIPE_LINKS=Object.freeze({
  18:Object.freeze({publicationId:'vk-pub-sloppy-cheeseburger-pasta-photo-20241103',recipeVersionId:'VK-DIN-CHEESY-SLOPPY-CHEESEBURGER-PASTA-PHOTO-20241103'}),
  // Lottery #32 historical Creamy Beef & Shells #205 stays separate from Soup Lovers skillet recipe.
  31:Object.freeze({publicationId:'vk-pub-souplovers-creamy-beef-shells-photo-20250104',recipeVersionId:'VK-DIN-SOUPLOVERS-CREAMYBEEFSHELLSCASSEROLE-001'}),
+ // Lottery #7: directly photographed exact-title Bacon Mac 'n' Cheese Taquitos, default ingredient source.
+ 6:Object.freeze({publicationId:'vk-pub-bacon-mac-cheese-taquitos-photo-20241102',recipeVersionId:'VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102'}),
+ // Lottery #80: two distinct photographed beef-and-cheese stuffed shell versions; opt-in only.
+ 79:Object.freeze({publicationId:'vk-pub-creamy-ricotta-beef-stuffed-shells-photo-20241016',recipeVersionId:'VK-DIN-CREAMY-RICOTTA-BEEF-STUFFED-SHELLS-PHOTO-20241016'}),
  // Screenshot records are published as selectable versions, NOT replacements for household lottery choices.
  22:Object.freeze({publicationId:'vk-pub-cajun-chicken-alfredo-screenshot-001',recipeVersionId:'VK-HH-SLOW-COOKER-CAJUN-CHICKEN-ALFREDO-SCREENSHOT-2026-11-17'}),
  40:Object.freeze({publicationId:'vk-pub-beef-tips-noodles-screenshot-001',recipeVersionId:'VK-HH-CROCKPOT-BEEF-TIPS-NOODLES-SCREENSHOT-2026-11-17'}),
@@ -79,7 +83,18 @@ const RECIPE_LINKS=Object.freeze({
 // differs from the household's existing lottery choice (ingredients or preparation).
 // #41 also contains mushrooms, unlike its current household planning template.
 // Nothing is substituted until the household deliberately selects that version.
-const RECIPE_OPT_IN_IDS=Object.freeze([18,22,31,37,40,51,76]);
+const RECIPE_OPT_IN_IDS=Object.freeze([18,22,31,37,40,51,76,79]);
+// Supplemental photographed variants for a single immutable lottery position.
+// Main RECIPE_LINKS retains the original stable ID; no extra lottery slots are added.
+const RECIPE_EXTRA_VERSION_LINKS=Object.freeze({
+ 79:Object.freeze([
+  Object.freeze({publicationId:'vk-pub-korean-bbq-beef-stuffed-shells-photo-20241204',recipeVersionId:'VK-DIN-KOREAN-BBQ-BEEF-STUFFED-SHELLS-PHOTO-20241204'})
+ ])
+});
+function recipeAllLinksForLottery(id){
+ const primary=RECIPE_LINKS[id];
+ return primary?[primary,...(RECIPE_EXTRA_VERSION_LINKS[id]||[])]:[];
+}
 const RECIPE_VERSION_KEY='vk-recipe-version-v01';
 function recipeVersionPreferences(){
  try{
@@ -90,13 +105,14 @@ function recipeVersionPreferences(){
 }
 function recipeSelectedVersionForLottery(id){
  if(!RECIPE_OPT_IN_IDS.includes(id))return null;
- const link=RECIPE_LINKS[id];
- return recipeVersionPreferences()[String(id)]===link.recipeVersionId?link.recipeVersionId:null;
+ const selection=recipeVersionPreferences()[String(id)];
+ const selected=recipeAllLinksForLottery(id).find(link=>link.recipeVersionId===selection);
+ return selected?selected.recipeVersionId:null;
 }
 function recipeSetVersionForLottery(id,versionId){
  if(!RECIPE_OPT_IN_IDS.includes(id)||typeof localStorage==='undefined')return false;
- const link=RECIPE_LINKS[id];
- if(versionId!==''&&versionId!==null&&versionId!==link.recipeVersionId)return false;
+ if(versionId!==''&&versionId!==null&&
+    !recipeAllLinksForLottery(id).some(link=>link.recipeVersionId===versionId))return false;
  try{
   const preferences=recipeVersionPreferences();
   if(versionId)preferences[String(id)]=versionId;
@@ -107,23 +123,27 @@ function recipeSetVersionForLottery(id,versionId){
 }
 function recipeVariantOptionsForLottery(id){
  if(!RECIPE_OPT_IN_IDS.includes(id)||typeof RECIPE_PUBLICATIONS==='undefined')return null;
- const link=RECIPE_LINKS[id],record=RECIPE_PUBLICATIONS[link.publicationId];
- if(!record||record.publicationAuthorization!=='approved-for-public-web'||
-    record.recipeVersionId!==link.recipeVersionId)return null;
- return [
-  {value:'',label:MEALS[id]+' — existing lottery choice (no reviewed recipe linked)'},
-  {value:link.recipeVersionId,label:record.title+' — screenshot alternative'+(id===40?' (contains mushrooms)':'')+
-   (record.methodStatus==='incomplete'?' (method incomplete)':'')}
- ];
+ const options=[{value:'',label:MEALS[id]+' — existing lottery choice (no reviewed recipe linked)'}];
+ for(const link of recipeAllLinksForLottery(id)){
+  const record=RECIPE_PUBLICATIONS[link.publicationId];
+  if(!record||record.publicationAuthorization!=='approved-for-public-web'||
+     record.recipeVersionId!==link.recipeVersionId)continue;
+  options.push({value:link.recipeVersionId,label:record.title+' — photographed alternative'+
+    (id===40?' (contains mushrooms)':'')+
+    (record.methodStatus==='incomplete'?' (method incomplete)':'')});
+ }
+ return options.length>1?options:null;
 }
 function recipeSelectedVariantTitleForLottery(id){
  const versionId=recipeSelectedVersionForLottery(id);
  if(!versionId||typeof RECIPE_PUBLICATIONS==='undefined')return null;
- const link=RECIPE_LINKS[id],record=RECIPE_PUBLICATIONS[link.publicationId];
+ const link=recipeAllLinksForLottery(id).find(item=>item.recipeVersionId===versionId);
+ const record=link&&RECIPE_PUBLICATIONS[link.publicationId];
  return record&&record.recipeVersionId===versionId?record.title:null;
 }
 function recipeLinkFor(id){
  if(!Object.prototype.hasOwnProperty.call(RECIPE_LINKS,id))return null;
- if(RECIPE_OPT_IN_IDS.includes(id)&&!recipeSelectedVersionForLottery(id))return null;
- return RECIPE_LINKS[id];
+ if(!RECIPE_OPT_IN_IDS.includes(id))return RECIPE_LINKS[id];
+ const selected=recipeSelectedVersionForLottery(id);
+ return selected?recipeAllLinksForLottery(id).find(link=>link.recipeVersionId===selected)||null:null;
 }
