@@ -64,6 +64,11 @@ const RECIPE_LINKS=Object.freeze({
  8:Object.freeze({publicationId:'vk-pub-garlic-butter-steak-bites-photo-20250531',recipeVersionId:'VK-DIN-GARLICBUTTER-STEAKBITES-PHOTO-20250531'}),
  // Lottery #38 remains the broad original by default; opt into the distinct photographed mac version.
  37:Object.freeze({publicationId:'vk-pub-creamy-baked-mac-photo-20260925',recipeVersionId:'VK-DIN-CREAMY-BAKED-MAC-CHEESE-PHOTO-20260925'}),
+ // Two directly visually checked source-specific alternatives; historical defaults remain untouched.
+ // Lottery #19 original Cheeseburger Macaroni is NOT silently replaced by sloppy cheeseburger pasta.
+ 18:Object.freeze({publicationId:'vk-pub-sloppy-cheeseburger-pasta-photo-20241103',recipeVersionId:'VK-DIN-CHEESY-SLOPPY-CHEESEBURGER-PASTA-PHOTO-20241103'}),
+ // Lottery #32 historical Creamy Beef & Shells #205 stays separate from Soup Lovers skillet recipe.
+ 31:Object.freeze({publicationId:'vk-pub-souplovers-creamy-beef-shells-photo-20250104',recipeVersionId:'VK-DIN-SOUPLOVERS-CREAMYBEEFSHELLSCASSEROLE-001'}),
  // Screenshot records are published as selectable versions, NOT replacements for household lottery choices.
  22:Object.freeze({publicationId:'vk-pub-cajun-chicken-alfredo-screenshot-001',recipeVersionId:'VK-HH-SLOW-COOKER-CAJUN-CHICKEN-ALFREDO-SCREENSHOT-2026-11-17'}),
  40:Object.freeze({publicationId:'vk-pub-beef-tips-noodles-screenshot-001',recipeVersionId:'VK-HH-CROCKPOT-BEEF-TIPS-NOODLES-SCREENSHOT-2026-11-17'}),
@@ -74,7 +79,7 @@ const RECIPE_LINKS=Object.freeze({
 // differs from the household's existing lottery choice (ingredients or preparation).
 // #41 also contains mushrooms, unlike its current household planning template.
 // Nothing is substituted until the household deliberately selects that version.
-const RECIPE_OPT_IN_IDS=Object.freeze([22,37,40,51,76]);
+const RECIPE_OPT_IN_IDS=Object.freeze([18,22,31,37,40,51,76]);
 const RECIPE_VERSION_KEY='vk-recipe-version-v01';
 function recipeVersionPreferences(){
  try{
