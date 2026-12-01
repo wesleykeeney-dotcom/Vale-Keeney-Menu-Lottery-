@@ -24,9 +24,9 @@ test('photographed Bacon Mac and Cheese Taquitos provides exact lottery #7 defau
  assert.equal(run('MEALS.length'),100);
  assert.equal(run('MEALS[6]'),'Bacon Mac & Cheese Taquitos');
  assert.equal(run('RECIPE_OPT_IN_IDS.includes(6)'),false);
- assert.equal(run('Object.keys(RECIPE_LINKS).length'),38);
- assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),39);
- assert.equal(run('RECIPE_OPT_IN_IDS.length'),8);
+ assert.equal(run('Object.keys(RECIPE_LINKS).length'),40);
+ assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),41);
+ assert.equal(run('RECIPE_OPT_IN_IDS.length'),10);
  assert.equal(run('Array.from({length:100},(_,id)=>approvedRecipeForLottery(id)).filter(Boolean).length'),30);
  const rec=run('approvedRecipeForLottery(6)');
  assert.equal(rec.recipeId,'VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102');
@@ -98,5 +98,5 @@ test('saved menu and pantry survive recipe switching, and unrelated selections r
  assert.equal(run('recipeSetVersionForLottery(6,"")'),false);
  assert.equal(run('recipeSetVersionForLottery(40,"VK-HH-CROCKPOT-BEEF-TIPS-NOODLES-SCREENSHOT-2026-11-17")'),true);
  assert.equal(run('approvedRecipeForLottery(40).recipeVersionId'),'VK-HH-CROCKPOT-BEEF-TIPS-NOODLES-SCREENSHOT-2026-11-17');
- assert.match(read('sw.js'),/vk-lottery-v27/);
+ assert.match(read('sw.js'),/vk-lottery-v28/);
 });
