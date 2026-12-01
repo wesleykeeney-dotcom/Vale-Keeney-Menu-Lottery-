@@ -810,6 +810,84 @@ const RECIPE_PUBLICATIONS=Object.freeze({
   sourceNote:'Source-specific owner-archived photograph transcription; original Baked Mac & Cheese lottery identity remains separate until the owner explicitly selects this version.'
  }),
 
+ 'vk-pub-sloppy-cheeseburger-pasta-photo-20241103':Object.freeze({
+  publicationId:'vk-pub-sloppy-cheeseburger-pasta-photo-20241103',
+  recipeId:'VK-DIN-CHEESY-SLOPPY-CHEESEBURGER-PASTA-PHOTO-20241103',
+  recipeVersionId:'VK-DIN-CHEESY-SLOPPY-CHEESEBURGER-PASTA-PHOTO-20241103',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[18],
+  title:'Cheesy Sloppy Cheeseburger Pasta — Photo Version',
+  versionType:'owner-approved separately selectable photo-specific recipe; not original Cheeseburger Macaroni',
+  sourceStatus:'Thirteen ingredient lines and six directions read directly from the original archived photograph on December 1, 2026. Visible Amelia Cooking post is not independently authenticated as the original author.',
+  ingredientStatus:'complete',methodStatus:'complete',householdSubstitutionsResolved:true,
+  yieldText:'4–6 servings',
+  ingredients:Object.freeze([
+   {name:'Rotini (or pasta of choice)',amount:'12 oz',department:'Pasta'},
+   {name:'Ground beef',amount:'1 lb',department:'Meat'},
+   {name:'Onion, diced',amount:'1 small',department:'Produce'},
+   {name:'Garlic, minced',amount:'1 clove',department:'Produce'},
+   {name:'Tomato sauce',amount:'1 can (15 oz)',department:'Canned & Jarred'},
+   {name:'Ketchup',amount:'1/4 cup',department:'Condiments'},
+   {name:'Mustard',amount:'2 tbsp',department:'Condiments'},
+   {name:'Worcestershire sauce',amount:'2 tbsp',department:'Condiments'},
+   {name:'Garlic powder',amount:'1 tsp',department:'Seasonings'},
+   {name:'Onion powder',amount:'1 tsp',department:'Seasonings'},
+   {name:'Salt and pepper',amount:'to taste',department:'Seasonings'},
+   {name:'Shredded cheddar cheese',amount:'2 cups',department:'Dairy'},
+   {name:'Olive oil',amount:'1 tbsp',department:'Pantry',optional:true}
+  ]),
+  steps:Object.freeze([
+   'Cook rotini in salted boiling water according to package directions; drain.',
+   'In a large skillet over medium heat, optionally use olive oil; brown ground beef with diced onion and minced garlic until the beef is cooked and the onion is soft; drain excess fat.',
+   'Add tomato sauce, ketchup, mustard, Worcestershire sauce, garlic powder and onion powder. Simmer on low for 5–7 minutes and season with salt and pepper to taste.',
+   'Mix drained pasta into the meat sauce to coat.',
+   'Sprinkle cheddar on top, cover for 2–3 minutes to melt, or use a broiler for a golden cheese topping.',
+   'Serve hot.'
+  ]),
+  notes:'Photographed recipe calls for tomato sauce, ketchup, and cheese; it is a distinct Cheesy Sloppy Cheeseburger Pasta source, not the historical Cheeseburger Macaroni formulation. Original photograph says prep 10 minutes, cook 20 minutes, total 30 minutes. Olive oil is optional. Tomato sauce is cooked in the photographed instructions; no allergy-safe substitution is asserted.',
+  shoppingNote:'This recipe replaces the broad Cheeseburger Macaroni shopping template ONLY when explicitly selected. The same 12 required photographed ingredient lines feed Groceries and Pantry; optional olive oil remains on the card but is not automatically purchased.',
+  sourceNote:'Source photograph visually read in Cooking Vault Phase 10B. Original image and private Drive credentials are not distributed. No source-specific recipe/version identity was merged.'
+ }),
+
+ 'vk-pub-souplovers-creamy-beef-shells-photo-20250104':Object.freeze({
+  publicationId:'vk-pub-souplovers-creamy-beef-shells-photo-20250104',
+  recipeId:'VK-DIN-SOUPLOVERS-CREAMYBEEFSHELLSCASSEROLE-001',
+  recipeVersionId:'VK-DIN-SOUPLOVERS-CREAMYBEEFSHELLSCASSEROLE-001',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[31],
+  title:'Rich and Comforting Creamy Beef Shells Casserole — Photo Version',
+  versionType:'owner-approved optional Soup Lovers source; not the unverified Creamy Beef & Shells #205 historical original',
+  sourceStatus:'Original archived Facebook photo visually compared December 1, 2026: thirteen ingredient entries and six pictured directions agree with the separately preserved Soup Lovers Vault recipe. Original publisher unverified.',
+  ingredientStatus:'complete',methodStatus:'complete',householdSubstitutionsResolved:true,
+  yieldText:'4 servings',
+  ingredients:Object.freeze([
+   {name:'Ground beef',amount:'1 lb',department:'Meat'},
+   {name:'Onion, diced',amount:'1 small',department:'Produce'},
+   {name:'Garlic, minced',amount:'2 cloves',department:'Produce'},
+   {name:'Beef broth',amount:'2 cups',department:'Canned & Jarred'},
+   {name:'Heavy cream',amount:'1 cup',department:'Dairy'},
+   {name:'Diced tomatoes',amount:'1 can (14.5 oz)',department:'Canned & Jarred'},
+   {name:'Shell pasta',amount:'2 cups',department:'Pasta'},
+   {name:'Shredded cheddar cheese',amount:'1 cup',department:'Dairy'},
+   {name:'Olive oil',amount:'1 tbsp',department:'Pantry'},
+   {name:'Dried basil',amount:'1 tsp',department:'Seasonings'},
+   {name:'Dried oregano',amount:'1 tsp',department:'Seasonings'},
+   {name:'Salt and pepper',amount:'to taste',department:'Seasonings'},
+   {name:'Fresh parsley',amount:'as desired',department:'Produce',optional:true}
+  ]),
+  steps:Object.freeze([
+   'Heat olive oil in a large skillet over medium heat. Add onion and garlic until onion is translucent.',
+   'Add ground beef; cook until browned, draining excess fat.',
+   'Stir in beef broth, heavy cream, diced tomatoes, dried basil and oregano; bring to a simmer.',
+   'Add shell pasta, cover and cook 15–20 minutes until pasta is cooked through and sauce thickens.',
+   'Stir in cheddar until melted; season with salt and pepper to taste.',
+   'Garnish with fresh parsley if desired and serve warm.'
+  ]),
+  notes:'The original image also prints 450 g for the beef, 500 ml for the broth, 240 ml for the cream, 200 g for the pasta, and 100 g for cheddar; retain those original parallel notations in the private Vault without assuming exact volume-to-weight conversion. Photo states prep 10 minutes, cook 25 minutes, total 35 minutes. This is a covered skillet preparation despite the Casserole title. Contains diced canned tomatoes simmered in the pictured method; do not infer allergy compatibility or substitute ingredients.',
+  shoppingNote:'The photographed Soup Lovers formulation is used only when explicitly selected for lottery #32. Groceries and Pantry use the same twelve required ingredient rows; optional parsley is not an automatic purchase. The historical #205 remains separate.',
+  sourceNote:'Source version read directly from the original archived photograph. Independent original publisher attribution has not been established. No private photo or Drive identifiers are included.'
+ }),
+
  'vk-pub-breakfast-sliders-screenshot-001':Object.freeze({
   publicationId:'vk-pub-breakfast-sliders-screenshot-001',
   recipeId:'VK-HH-SAUSAGE-EGG-CHEESE-BREAKFAST-SLIDERS-001',
