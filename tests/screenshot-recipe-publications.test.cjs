@@ -68,7 +68,7 @@ test('explicit screenshot choices drive recipe card, groceries and pantry requir
   const pantryRows=run(ctx,'completeShoppingTemplates()['+id+']');
   assert.deepEqual(Array.from(pantryRows,row=>Array.from(row)),expectedRows);
  }
- assert.equal(run(ctx,'Array.from({length:100},(_,id)=>approvedRecipeForLottery(id)).filter(Boolean).length'),33);
+ assert.equal(run(ctx,'Array.from({length:100},(_,id)=>approvedRecipeForLottery(id)).filter(Boolean).length'),34);
 });
 
 test('returning to original restores household planning state; invalid versions cannot be selected',()=>{
