@@ -59,19 +59,23 @@ test('source-incomplete candidates remain blocked and cannot masquerade as cook-
  assert.match(packets.method,/incomplete/);
  assert.equal(packets.documentedYield,null);
  assert.ok(packets.unresolved.some(x=>/time and temperature/.test(x)));
- for(const id of [11,17,49,52])assert.equal(links[id],undefined);
+ for(const id of [11,17,52])assert.equal(links[id],undefined);
+ // Source-specific #50 photo ingredients may be linked as an optional version
+ // without overwriting the historical queue candidate or enabling its default.
+ assert.equal(links[49].recipeVersionId,'VK-DIN-CROCKPOT-HAMBURGER-POTATO-PHOTO-20261201');
+ assert.equal(vm.runInNewContext(read('recipe-links.js')+';recipeLinkFor(49);'),null);
  for(const c of queue.candidates.filter(x=>x.lotteryId!==3)){
   assert.notEqual(c.status,'pending_specific_publication_approval','only the next complete manuscript candidate goes to authorization');
  }
 });
 
 test('approved Taco Casserole #6 and existing household publications remain linked',()=>{
- assert.equal(Object.keys(links).length,32);
- assert.equal(Object.keys(pubs).length,32);
+ assert.equal(Object.keys(links).length,40);
+ assert.equal(Object.keys(pubs).length,41);
  assert.equal(pubs[links[5].publicationId].recipeVersionId,links[5].recipeVersionId);
  assert.equal(pubs[links[5].publicationId].publicationAuthorization,'approved-for-public-web');
  assert.equal(mealNames[5],'Taco Casserole');
- assert.match(read('sw.js'),/vk-lottery-v24/,'new recipe and sauce selector require a cache update');
+ assert.match(read('sw.js'),/vk-lottery-v28/,'new recipe and sauce selector require a cache update');
 });
 
 test('review documentation is linked and does not certify a historical original',()=>{
