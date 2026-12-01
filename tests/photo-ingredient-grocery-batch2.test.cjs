@@ -24,9 +24,9 @@ test('100 original lottery entries and seven optional source versions are preser
  assert.equal(run('MEALS.length'),100);
  assert.equal(run('MEALS[18]'),'Cheeseburger Macaroni');
  assert.equal(run('MEALS[31]'),'Creamy Beef & Shells');
- assert.equal(run('Object.keys(RECIPE_LINKS).length'),38);
- assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),39);
- assert.equal(run('RECIPE_OPT_IN_IDS.length'),8);
+ assert.equal(run('Object.keys(RECIPE_LINKS).length'),40);
+ assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),41);
+ assert.equal(run('RECIPE_OPT_IN_IDS.length'),10);
  assert.equal(run('approvedRecipeForLottery(18)'),null);
  assert.equal(run('approvedRecipeForLottery(31)'),null);
  assert.equal(run('publishedShoppingRowsForLottery(18)'),null);
@@ -101,5 +101,5 @@ test('selecting and reverting two variants never changes saved lottery/grocery/p
  assert.equal(run('approvedRecipeForLottery(31)'),null);
  assert.equal(run('Object.keys(completeShoppingTemplates()).length'),36);
  assert.deepEqual(protectedKeys.map(k=>saved.get(k)),original);
- assert.match(read('sw.js'),/vk-lottery-v27/);
+ assert.match(read('sw.js'),/vk-lottery-v28/);
 });
