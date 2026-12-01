@@ -888,6 +888,112 @@ const RECIPE_PUBLICATIONS=Object.freeze({
   sourceNote:'Source version read directly from the original archived photograph. Independent original publisher attribution has not been established. No private photo or Drive identifiers are included.'
  }),
 
+ 'vk-pub-bacon-mac-cheese-taquitos-photo-20241102':Object.freeze({
+  publicationId:'vk-pub-bacon-mac-cheese-taquitos-photo-20241102',
+  recipeId:'VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102',
+  recipeVersionId:'VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[6],
+  title:"Bacon Mac 'n' Cheese Taquitos — Original Photo",
+  versionType:'photo-verified exact-title default household recipe',
+  sourceStatus:'The original owner-archived photo explicitly names Bacon Mac n Cheese Taquitos and shows every ingredient, five cooking stages, six servings, and a 400°F bake. Cooking spray has no numeric amount in the photographed ingredient list.',
+  ingredientStatus:'complete',methodStatus:'complete',householdSubstitutionsResolved:true,
+  yieldText:'6 servings',
+  ingredients:Object.freeze([
+   {name:'Macaroni and cheese',amount:'2 cups',department:'Prepared Food'},
+   {name:'Bacon, cooked and crumbled',amount:'4 slices',department:'Meat'},
+   {name:'Small flour tortillas',amount:'12 small',department:'Bakery'},
+   {name:'Shredded cheddar cheese',amount:'1 cup',department:'Dairy'},
+   {name:'Cooking spray',amount:'Not specified',department:'Pantry'}
+  ]),
+  steps:Object.freeze([
+   'Preheat oven to 400°F (200°C).',
+   'In a bowl, mix macaroni and cheese with crumbled bacon.',
+   'Spoon the mixture onto each tortilla and roll tightly.',
+   'Place seam side down on a baking sheet, spray with cooking spray, and bake 15–20 minutes until golden.',
+   'Serve warm with your favorite dipping sauce.'
+  ]),
+  notes:'Original photo states prep time 10 minutes, cooking time 20 minutes, and six servings. Macaroni and cheese is a source-listed prepared ingredient; its component ingredients are NOT specified in this recipe. Favorite dipping sauce is a source suggestion with no quantified ingredient requirement.',
+  shoppingNote:'Default #7 grocery list follows the source exactly: prepared macaroni and cheese 2 cups, 4 bacon slices, 12 small tortillas, 1 cup cheddar and cooking spray (unmeasured). No additional recipe for macaroni and cheese or dipping sauce has been invented.',
+  sourceNote:'Exact photographed ingredient text, source-specific version in private Vault Phase 10C; photographed recipe is authoritative, publisher attribution unconfirmed.'
+ }),
+
+ 'vk-pub-creamy-ricotta-beef-stuffed-shells-photo-20241016':Object.freeze({
+  publicationId:'vk-pub-creamy-ricotta-beef-stuffed-shells-photo-20241016',
+  recipeId:'VK-DIN-CREAMY-RICOTTA-BEEF-STUFFED-SHELLS-PHOTO-20241016',
+  recipeVersionId:'VK-DIN-CREAMY-RICOTTA-BEEF-STUFFED-SHELLS-PHOTO-20241016',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[79],
+  title:'Creamy Ricotta Beef Stuffed Shells Pasta — Photo Version',
+  versionType:'owner-approved source-specific optional ricotta and tomato stuffed shells',
+  sourceStatus:'Original photograph has eleven ingredient entries and seven numbered cooking instructions for six servings. Mozzarella quantity is internally inconsistent between its ingredient list and method, and must not be silently normalized.',
+  ingredientStatus:'complete',methodStatus:'incomplete',householdSubstitutionsResolved:true,
+  yieldText:'6 servings',
+  ingredients:Object.freeze([
+   {name:'Large pasta shells',amount:'20 large',department:'Pasta'},
+   {name:'Lean ground beef',amount:'1 lb',department:'Meat'},
+   {name:'Ricotta cheese',amount:'1 cup',department:'Dairy'},
+   {name:'Shredded mozzarella cheese',amount:'1 cup',department:'Dairy',preparation:'source says divided; amount to save for topping unresolved'},
+   {name:'Grated Pecorino Romano cheese',amount:'1/2 cup',department:'Dairy'},
+   {name:'Egg, beaten',amount:'1 large',department:'Dairy'},
+   {name:'Tomato basil sauce',amount:'2 cups',department:'Canned & Jarred'},
+   {name:'Dried oregano',amount:'1 tsp',department:'Seasonings'},
+   {name:'Garlic, minced',amount:'2 cloves',department:'Produce'},
+   {name:'Salt and black pepper',amount:'to taste',department:'Seasonings'},
+   {name:'Fresh parsley, chopped (garnish)',amount:'Not specified',department:'Produce'}
+  ]),
+  steps:Object.freeze([
+   'Preheat oven to 375°F (190°C).',
+   'Cook pasta shells in salted boiling water until just firm. Drain and cool briefly.',
+   'Brown ground beef in a skillet over medium heat, then add minced garlic and oregano until aromatic; remove from heat.',
+   'Combine cooled beef with ricotta, 1 cup mozzarella, Pecorino Romano, beaten egg, salt and pepper. This conflicts with the ingredient line calling the same 1 cup of mozzarella divided.',
+   'Spread 1 cup of sauce on the bottom of a baking dish, stuff the shells and arrange in the dish. Add remaining sauce and the photographed "last bit" of mozzarella; source gives no unambiguous remaining quantity.',
+   'Cover with foil and bake for 25 minutes; uncover and bake for 10 minutes until the cheese bubbles and becomes golden.',
+   'Cool slightly and garnish with parsley before serving.'
+  ]),
+  notes:'The source ingredient list supplies exactly 1 cup mozzarella labeled divided; the printed instructions then put a full cup into the filling but also call for additional mozzarella on top. No extra mozzarella has been added to grocery totals. This source-contradiction prevents cooking-ready status until reconciled. Original photo states 20-minute prep and 55-minute total time. Tomato basil sauce is cooked in the method; do not invent allergen substitution.',
+  shoppingNote:'For selected #80 ricotta version, groceries and pantry use the eleven photo ingredients and EXACTLY one cup mozzarella. This is not the Korean BBQ version and is not the unselected broad lottery original.',
+  sourceNote:'Original archived photograph from Cooking Vault Phase 10C; source-specific variant, not an asserted historical default.'
+ }),
+
+ 'vk-pub-korean-bbq-beef-stuffed-shells-photo-20241204':Object.freeze({
+  publicationId:'vk-pub-korean-bbq-beef-stuffed-shells-photo-20241204',
+  recipeId:'VK-DIN-KOREAN-BBQ-BEEF-STUFFED-SHELLS-PHOTO-20241204',
+  recipeVersionId:'VK-DIN-KOREAN-BBQ-BEEF-STUFFED-SHELLS-PHOTO-20241204',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[79],
+  title:'Korean BBQ Beef Stuffed Shells — Photo Version',
+  versionType:'owner-approved separately selected Korean BBQ beef shells',
+  sourceStatus:'Eleven ingredient amounts, seven preparation stages and four-serving yield directly read from the original archived Korean BBQ Beef Stuffed Shells photo.',
+  ingredientStatus:'complete',methodStatus:'complete',householdSubstitutionsResolved:true,
+  yieldText:'4 servings',
+  ingredients:Object.freeze([
+   {name:'Jumbo pasta shells',amount:'12',department:'Pasta'},
+   {name:'Ground beef',amount:'1 lb',department:'Meat'},
+   {name:'Onion, finely chopped',amount:'1 small',department:'Produce'},
+   {name:'Ginger, minced',amount:'1 tablespoon',department:'Produce'},
+   {name:'Soy sauce',amount:'3 tablespoons',department:'Condiments'},
+   {name:'Gochujang (Korean red chili paste)',amount:'2 tablespoons',department:'Condiments'},
+   {name:'Honey',amount:'1 tablespoon',department:'Condiments'},
+   {name:'Sesame oil',amount:'1 teaspoon',department:'Pantry'},
+   {name:'Shredded mozzarella cheese',amount:'1/2 cup',department:'Dairy'},
+   {name:'Sesame seeds',amount:'1 tablespoon',department:'Pantry'},
+   {name:'Green onions, chopped',amount:'2',department:'Produce'}
+  ]),
+  steps:Object.freeze([
+   'Cook pasta shells according to package directions, drain and set aside.',
+   'Heat sesame oil in a skillet over medium-high heat; add beef, onion and minced ginger. Cook until beef is browned.',
+   'Stir in soy sauce, gochujang and honey. Simmer 5–7 minutes until the sauce thickens slightly.',
+   'Preheat oven to 375°F (190°C).',
+   'Stuff the cooked shells with beef filling and arrange them in a baking dish.',
+   'Sprinkle mozzarella over each stuffed shell and bake for 15 minutes or until cheese melts and bubbles.',
+   'Garnish with sesame seeds and chopped green onions before serving.'
+  ]),
+  notes:'Photo states prep time 20 minutes, cooking time 30 minutes, total time 50 minutes, four servings. This is a distinctly seasoned Korean BBQ dish, not an alias of ricotta and tomato beef shells.',
+  shoppingNote:'Choosing Korean BBQ for #80 changes the recipe card, Groceries and Pantry together; choose the original or ricotta version to revert. Neither stuffed-shell photo version is a default.',
+  sourceNote:'Direct original photograph source review in private Vault Phase 10C. Source-specific public version does not modify the broad #80 historical recipe identity.'
+ }),
+
  'vk-pub-breakfast-sliders-screenshot-001':Object.freeze({
   publicationId:'vk-pub-breakfast-sliders-screenshot-001',
   recipeId:'VK-HH-SAUSAGE-EGG-CHEESE-BREAKFAST-SLIDERS-001',
