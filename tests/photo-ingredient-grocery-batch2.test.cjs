@@ -82,7 +82,7 @@ test('photographed Soup Lovers Creamy Beef Shells is a distinct opt-in version w
  ];
  assert.deepEqual(rows(run,'publishedShoppingRowsForLottery(31)'),expected);
  assert.deepEqual(rows(run,'completeShoppingTemplates()[31]'),expected);
- assert.match(r.notes,/metric equivalents/);
+ assert.match(r.notes,/original parallel notations/);
  assert.match(r.notes,/Contains diced canned tomatoes/);
  assert.ok(!rows(run,'completeShoppingTemplates()[31]').some(x=>x[1]==='Fresh parsley'));
 });
