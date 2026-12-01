@@ -35,8 +35,8 @@ const run=(ctx,code)=>vm.runInContext(code,ctx);
 test('100 lottery choices and existing linked records are preserved; screenshots never silently replace them',()=>{
  const ctx=app();
  assert.equal(run(ctx,'MEALS.length'),100);
- assert.equal(run(ctx,'Object.keys(RECIPE_LINKS).length'),38,'30 default lottery choices plus eight opt-in IDs and one extra source version');
- assert.equal(run(ctx,'Object.keys(RECIPE_PUBLICATIONS).length'),39);
+ assert.equal(run(ctx,'Object.keys(RECIPE_LINKS).length'),40,'30 default lottery choices plus ten opt-in IDs and one extra source version');
+ assert.equal(run(ctx,'Object.keys(RECIPE_PUBLICATIONS).length'),41);
  assert.equal(run(ctx,'Array.from({length:100},(_,id)=>approvedRecipeForLottery(id)).filter(Boolean).length'),30);
  for(const [id,meal] of screenshotRecipes){
   assert.equal(run(ctx,'MEALS['+id+']'),meal);
