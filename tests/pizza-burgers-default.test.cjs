@@ -42,8 +42,8 @@ test('lottery #31 has the chosen slow-cooker version by default with no opt-in o
  assert.equal(run('MEALS.length'),100);
  assert.equal(run('MEALS[30]'),'Pizza Burgers');
  assert.equal(run('RECIPE_OPT_IN_IDS.includes(30)'),false);
- assert.equal(run('Object.keys(RECIPE_LINKS).length'),38);
- assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),39);
+ assert.equal(run('Object.keys(RECIPE_LINKS).length'),40);
+ assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),41);
  assert.equal(run('recipeLinkFor(30).recipeVersionId'),'VK-DIN-SLOWCOOKER-PIZZABURGER-001');
  assert.equal(run('approvedRecipeForLottery(30).title'),'Slow Cooker Pepperoni Pizza Burgers');
  assert.equal(run('approvedRecipeForLottery(30).lotteryIds[0]'),30);
@@ -85,5 +85,5 @@ test('version status remains honest and PWA refresh includes the change',()=>{
  assert.match(recipe.sourceStatus,/publisher identity is not established/);
  assert.match(recipe.shoppingNote,/do not automatically scale/i);
  assert.match(recipe.sourceNote,/does not change the Cooking Vault canonical record/);
- assert.match(read('sw.js'),/vk-lottery-v27/);
+ assert.match(read('sw.js'),/vk-lottery-v28/);
 });
