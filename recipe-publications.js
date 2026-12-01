@@ -873,7 +873,7 @@ const RECIPE_PUBLICATIONS=Object.freeze({
    {name:'Dried basil',amount:'1 tsp',department:'Seasonings'},
    {name:'Dried oregano',amount:'1 tsp',department:'Seasonings'},
    {name:'Salt and pepper',amount:'to taste',department:'Seasonings'},
-   {name:'Fresh parsley',amount:'as desired',department:'Produce',optional:true}
+   {name:'Fresh parsley',amount:'Not specified',department:'Produce',optional:true}
   ]),
   steps:Object.freeze([
    'Heat olive oil in a large skillet over medium heat. Add onion and garlic until onion is translucent.',
