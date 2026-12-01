@@ -753,6 +753,63 @@ const RECIPE_PUBLICATIONS=Object.freeze({
   sourceNote:'Owner expressly chose this version as the default. This public publication does not change the Cooking Vault canonical record, status, lock or source-verification fields.'
  }),
 
+ 'vk-pub-garlic-butter-steak-bites-photo-20250531':Object.freeze({
+  publicationId:'vk-pub-garlic-butter-steak-bites-photo-20250531',
+  recipeId:'VK-DIN-GARLICBUTTER-STEAKBITES-PHOTO-20250531',
+  recipeVersionId:'VK-DIN-GARLICBUTTER-STEAKBITES-PHOTO-20250531',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[8],
+  title:'Garlic Butter Steak Bites — Photographed Ingredient Version',
+  versionType:'owner-approved source-photo ingredient version; distinct from unresolved historical original',
+  sourceStatus:'Ingredient text visually checked against the original owner-archived photographed recipe panel on December 1, 2026. No cooking method or yield is visible in that photograph; publisher identity is unverified.',
+  ingredientStatus:'complete',methodStatus:'incomplete',householdSubstitutionsResolved:true,
+  yieldText:null,
+  ingredients:Object.freeze([
+   {name:'Sirloin steak',amount:'2 lb',department:'Meat'},
+   {name:'Olive oil',amount:'1 tbsp',department:'Pantry'},
+   {name:'Black pepper',amount:'1/2 tsp',department:'Seasonings'},
+   {name:'Salt',amount:'1/2 tsp',department:'Seasonings'},
+   {name:'Unsalted butter',amount:'1/4 cup',department:'Dairy'},
+   {name:'Garlic',amount:'5 cloves',department:'Produce'},
+   {name:'Italian seasoning',amount:'1/2 tsp',department:'Seasonings'},
+   {name:'Fresh parsley',amount:'1 tbsp',department:'Produce'}
+  ]),
+  steps:Object.freeze([]),
+  notes:'The source photograph contains eight ingredient measurements but no cooking instructions, heat levels, cooking times, or yield. No recipe method has been inferred or borrowed from another source.',
+  shoppingNote:'Photo-matched eight-line ingredient list for lottery #9. Groceries and Pantry use these exact amounts. Ingredient coverage does not mean cooking instructions are complete; no family-size scaling has been applied.',
+  sourceNote:'Distinct owner-approved photo-specific source. The unverified historical Garlic Butter Steak Bites record remains untouched.'
+ }),
+
+ 'vk-pub-creamy-baked-mac-photo-20260925':Object.freeze({
+  publicationId:'vk-pub-creamy-baked-mac-photo-20260925',
+  recipeId:'VK-DIN-CREAMY-BAKED-MAC-CHEESE-PHOTO-20260925',
+  recipeVersionId:'VK-DIN-CREAMY-BAKED-MAC-CHEESE-PHOTO-20260925',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[37],
+  title:'Creamy Baked Mac & Cheese — Photographed Ingredient Version',
+  versionType:'owner-approved photograph-specific option, not the default Baked Mac & Cheese source',
+  sourceStatus:'All eleven ingredient lines visually read from the labeled Creamy Baked Mac & Cheese panel of the archived six-dinner image on December 1, 2026. No cooking instructions or yield are supplied in that panel.',
+  ingredientStatus:'complete',methodStatus:'incomplete',householdSubstitutionsResolved:true,
+  yieldText:null,
+  ingredients:Object.freeze([
+   {name:'Elbow macaroni',amount:'12 oz',department:'Pasta'},
+   {name:'Shredded cheddar cheese',amount:'2 cups',department:'Dairy'},
+   {name:'Mozzarella cheese',amount:'1 cup',department:'Dairy'},
+   {name:'Milk',amount:'1 cup',department:'Dairy'},
+   {name:'Heavy cream',amount:'1/2 cup',department:'Dairy'},
+   {name:'Butter',amount:'3 tbsp',department:'Dairy'},
+   {name:'All-purpose flour',amount:'3 tbsp',department:'Baking'},
+   {name:'Garlic powder',amount:'1 tsp',department:'Seasonings'},
+   {name:'Salt',amount:'1/2 tsp',department:'Seasonings'},
+   {name:'Black pepper',amount:'1/2 tsp',department:'Seasonings'},
+   {name:'Breadcrumbs',amount:'1/2 cup',department:'Pantry',optional:true}
+  ]),
+  steps:Object.freeze([]),
+  notes:'The image labels the final 1/2 cup breadcrumbs optional. The method, baking time, oven temperature, and yield are not shown; do not fill those fields from other macaroni recipes.',
+  shoppingNote:'This is an explicitly selected alternative for lottery #38, not an automatic replacement. Ten required ingredient amounts derive from the photographed source; optional breadcrumbs are excluded from automatic groceries.',
+  sourceNote:'Source-specific owner-archived photograph transcription; original Baked Mac & Cheese lottery identity remains separate until the owner explicitly selects this version.'
+ }),
+
  'vk-pub-breakfast-sliders-screenshot-001':Object.freeze({
   publicationId:'vk-pub-breakfast-sliders-screenshot-001',
   recipeId:'VK-HH-SAUSAGE-EGG-CHEESE-BREAKFAST-SLIDERS-001',
