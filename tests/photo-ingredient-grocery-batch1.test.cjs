@@ -55,8 +55,8 @@ test('photographed steak ingredient list is the exact default for immutable lott
  assert.equal(run('MEALS.length'),100);
  assert.equal(run('MEALS[8]'),'Garlic Butter Steak Bites');
  assert.equal(run('RECIPE_OPT_IN_IDS.includes(8)'),false);
- assert.equal(run('Object.keys(RECIPE_LINKS).length'),38);
- assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),39);
+ assert.equal(run('Object.keys(RECIPE_LINKS).length'),40);
+ assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),41);
  assert.equal(run('approvedRecipeForLottery(8).recipeVersionId'),'VK-DIN-GARLICBUTTER-STEAKBITES-PHOTO-20250531');
  assert.equal(run('approvedRecipeForLottery(8).ingredients.length'),8);
  assert.equal(run('approvedRecipeForLottery(8).methodStatus'),'incomplete');
@@ -108,5 +108,5 @@ test('photo variants preserve existing lottery, grocery checkmarks, and pantry s
  assert.deepEqual(keys.map(k=>saved.get(k)),before);
  assert.equal(run('recipeSetVersionForLottery(8,"")'),false);
  assert.equal(run('approvedRecipeForLottery(8).ingredients.length'),8);
- assert.match(read('sw.js'),/vk-lottery-v27/);
+ assert.match(read('sw.js'),/vk-lottery-v28/);
 });
