@@ -59,7 +59,11 @@ test('source-incomplete candidates remain blocked and cannot masquerade as cook-
  assert.match(packets.method,/incomplete/);
  assert.equal(packets.documentedYield,null);
  assert.ok(packets.unresolved.some(x=>/time and temperature/.test(x)));
- for(const id of [11,17,49,52])assert.equal(links[id],undefined);
+ for(const id of [11,17,52])assert.equal(links[id],undefined);
+ // Source-specific #50 photo ingredients may be linked as an optional version
+ // without overwriting the historical queue candidate or enabling its default.
+ assert.equal(links[49].recipeVersionId,'VK-DIN-CROCKPOT-HAMBURGER-POTATO-PHOTO-20261201');
+ assert.equal(vm.runInNewContext(read('recipe-links.js')+'\\nrecipeLinkFor(49);'),null);
  for(const c of queue.candidates.filter(x=>x.lotteryId!==3)){
   assert.notEqual(c.status,'pending_specific_publication_approval','only the next complete manuscript candidate goes to authorization');
  }
