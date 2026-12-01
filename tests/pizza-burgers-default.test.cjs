@@ -42,8 +42,8 @@ test('lottery #31 has the chosen slow-cooker version by default with no opt-in o
  assert.equal(run('MEALS.length'),100);
  assert.equal(run('MEALS[30]'),'Pizza Burgers');
  assert.equal(run('RECIPE_OPT_IN_IDS.includes(30)'),false);
- assert.equal(run('Object.keys(RECIPE_LINKS).length'),32);
- assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),32);
+ assert.equal(run('Object.keys(RECIPE_LINKS).length'),34);
+ assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'),34);
  assert.equal(run('recipeLinkFor(30).recipeVersionId'),'VK-DIN-SLOWCOOKER-PIZZABURGER-001');
  assert.equal(run('approvedRecipeForLottery(30).title'),'Slow Cooker Pepperoni Pizza Burgers');
  assert.equal(run('approvedRecipeForLottery(30).lotteryIds[0]'),30);
@@ -64,8 +64,8 @@ test('six governing source amounts are exactly shared by recipe, groceries and p
  const shopping=Array.from(run('publishedShoppingRowsForLottery(30)'),x=>Array.from(x));
  assert.deepEqual(shopping,archivedIngredients.map(x=>[x[2],x[0],x[1]]));
  assert.deepEqual(Array.from(run('completeShoppingTemplates()[30]'),x=>Array.from(x)),shopping);
- assert.equal(run('Object.keys(completeShoppingTemplates()).length'),34,
-  'previous 33 complete household mappings plus Pizza Burgers');
+ assert.equal(run('Object.keys(completeShoppingTemplates()).length'),35,
+  'prior 34 complete mappings plus photographed Garlic Butter Steak Bites');
 });
 test('unrelated screenshot versions stay opt-in, no preference or grocery state is changed',()=>{
  const {run,data}=setup();
@@ -85,5 +85,5 @@ test('version status remains honest and PWA refresh includes the change',()=>{
  assert.match(recipe.sourceStatus,/publisher identity is not established/);
  assert.match(recipe.shoppingNote,/do not automatically scale/i);
  assert.match(recipe.sourceNote,/does not change the Cooking Vault canonical record/);
- assert.match(read('sw.js'),/vk-lottery-v24/);
+ assert.match(read('sw.js'),/vk-lottery-v25/);
 });
