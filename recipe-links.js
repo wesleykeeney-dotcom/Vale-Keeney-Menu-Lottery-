@@ -73,6 +73,9 @@ const RECIPE_LINKS=Object.freeze({
  6:Object.freeze({publicationId:'vk-pub-bacon-mac-cheese-taquitos-photo-20241102',recipeVersionId:'VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102'}),
  // Lottery #80: two distinct photographed beef-and-cheese stuffed shell versions; opt-in only.
  79:Object.freeze({publicationId:'vk-pub-creamy-ricotta-beef-stuffed-shells-photo-20241016',recipeVersionId:'VK-DIN-CREAMY-RICOTTA-BEEF-STUFFED-SHELLS-PHOTO-20241016'}),
+ // #50 and #55: photo-supported ingredient-only source versions, never automatic defaults.
+ 49:Object.freeze({publicationId:'vk-pub-crockpot-hamburger-potato-photo-20261201',recipeVersionId:'VK-DIN-CROCKPOT-HAMBURGER-POTATO-PHOTO-20261201'}),
+ 54:Object.freeze({publicationId:'vk-pub-one-pot-taco-rice-photo-20261201',recipeVersionId:'VK-DIN-ONE-POT-TACO-RICE-PHOTO-20261201'}),
  // Screenshot records are published as selectable versions, NOT replacements for household lottery choices.
  22:Object.freeze({publicationId:'vk-pub-cajun-chicken-alfredo-screenshot-001',recipeVersionId:'VK-HH-SLOW-COOKER-CAJUN-CHICKEN-ALFREDO-SCREENSHOT-2026-11-17'}),
  40:Object.freeze({publicationId:'vk-pub-beef-tips-noodles-screenshot-001',recipeVersionId:'VK-HH-CROCKPOT-BEEF-TIPS-NOODLES-SCREENSHOT-2026-11-17'}),
@@ -83,7 +86,7 @@ const RECIPE_LINKS=Object.freeze({
 // differs from the household's existing lottery choice (ingredients or preparation).
 // #41 also contains mushrooms, unlike its current household planning template.
 // Nothing is substituted until the household deliberately selects that version.
-const RECIPE_OPT_IN_IDS=Object.freeze([18,22,31,37,40,51,76,79]);
+const RECIPE_OPT_IN_IDS=Object.freeze([18,22,31,37,40,49,51,54,76,79]);
 // Supplemental photographed variants for a single immutable lottery position.
 // Main RECIPE_LINKS retains the original stable ID; no extra lottery slots are added.
 const RECIPE_EXTRA_VERSION_LINKS=Object.freeze({
@@ -129,7 +132,7 @@ function recipeVariantOptionsForLottery(id){
   if(!record||record.publicationAuthorization!=='approved-for-public-web'||
      record.recipeVersionId!==link.recipeVersionId)continue;
   options.push({value:link.recipeVersionId,label:record.title+' — photographed alternative'+
-    (id===40?' (contains mushrooms)':'')+
+    ([40,49].includes(id)?' (contains mushrooms)':'')+(id===54?' (contains canned tomatoes; method not shown)':'')+
     (record.methodStatus==='incomplete'?' (method incomplete)':'')});
  }
  return options.length>1?options:null;
