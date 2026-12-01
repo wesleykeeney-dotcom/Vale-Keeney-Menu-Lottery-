@@ -994,6 +994,62 @@ const RECIPE_PUBLICATIONS=Object.freeze({
   sourceNote:'Direct original photograph source review in private Vault Phase 10C. Source-specific public version does not modify the broad #80 historical recipe identity.'
  }),
 
+ 'vk-pub-crockpot-hamburger-potato-photo-20261201':Object.freeze({
+  publicationId:'vk-pub-crockpot-hamburger-potato-photo-20261201',
+  recipeId:'VK-DIN-CROCKPOT-HAMBURGER-POTATO-PHOTO-20261201',
+  recipeVersionId:'VK-DIN-CROCKPOT-HAMBURGER-POTATO-PHOTO-20261201',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[49],
+  title:'Crockpot Hamburger and Potato Casserole — Photo Version',
+  versionType:'explicitly selected original-photo ingredient version; not the household mushroom-free default',
+  sourceStatus:'Eight original photographed ingredient lines were visually checked. The source caption says serves six and cook time seven hours but does not document full cooking instructions or the slow-cooker setting. Contains cream of mushroom soup.',
+  ingredientStatus:'complete',methodStatus:'incomplete',householdSubstitutionsResolved:true,
+  yieldText:'6 servings',
+  ingredients:Object.freeze([
+   {name:'Ground beef',amount:'1 lb',department:'Meat'},
+   {name:'Potatoes, thinly sliced',amount:'4 medium',department:'Produce'},
+   {name:'Onion, chopped',amount:'1',department:'Produce'},
+   {name:'Cream of mushroom soup',amount:'1 (10.5 oz) can',department:'Canned & Jarred'},
+   {name:'Shredded cheddar cheese',amount:'1 cup',department:'Dairy'},
+   {name:'Milk',amount:'1/2 cup',department:'Dairy'},
+   {name:'Garlic powder',amount:'1 tsp',department:'Seasonings'},
+   {name:'Salt and black pepper',amount:'to taste',department:'Seasonings'}
+  ]),
+  steps:Object.freeze([]),
+  notes:'Directly read from the original six-panel slow-cooker recipe photo. No cooking steps, slow-cooker temperature/setting, or sequencing instructions are shown. This variant contains cream of mushroom soup, which is not the household mushroom-free version; no substitute was invented.',
+  shoppingNote:'Lottery #50 keeps its existing household source by default. Only selecting this variant uses the photographed eight ingredient rows in recipe, Groceries and Pantry. This original source includes mushroom soup. No automatic change to the default shopping list.',
+  sourceNote:'Private Cooking Vault Phase 10D original photo review. The image and Drive IDs are not published.'
+ }),
+
+ 'vk-pub-one-pot-taco-rice-photo-20261201':Object.freeze({
+  publicationId:'vk-pub-one-pot-taco-rice-photo-20261201',
+  recipeId:'VK-DIN-ONE-POT-TACO-RICE-PHOTO-20261201',
+  recipeVersionId:'VK-DIN-ONE-POT-TACO-RICE-PHOTO-20261201',
+  publicationAuthorization:'approved-for-public-web',
+  lotteryIds:[54],
+  title:'One-Pot Taco Rice — Photo Version',
+  versionType:'explicitly selected original-photo ingredient version; not confirmed Taco Rice Bowls default',
+  sourceStatus:'Ten original photographed ingredient entries were visually checked. The photo says serves six and cook time 25 minutes but does not show full method or preparation steps.',
+  ingredientStatus:'complete',methodStatus:'incomplete',householdSubstitutionsResolved:true,
+  yieldText:'6 servings',
+  ingredients:Object.freeze([
+   {name:'Ground beef',amount:'1 lb',department:'Meat'},
+   {name:'Onion, chopped',amount:'1 small',department:'Produce'},
+   {name:'Garlic, minced',amount:'3 cloves',department:'Produce'},
+   {name:'Taco seasoning',amount:'1 packet (1 oz)',department:'Seasonings'},
+   {name:'Long grain rice',amount:'1 cup',department:'Rice & Grains'},
+   {name:'Diced tomatoes with green chiles',amount:'1 (14.5 oz) can',department:'Canned & Jarred'},
+   {name:'Beef broth',amount:'2 cups',department:'Canned & Jarred'},
+   {name:'Corn kernels',amount:'1 cup',department:'Produce'},
+   {name:'Shredded cheddar cheese',amount:'1 cup',department:'Dairy'},
+   {name:'Salt and black pepper',amount:'to taste',department:'Seasonings'}
+  ]),
+  steps:Object.freeze([]),
+  notes:'This is the photographed One-Pot Taco Rice, not a documented Taco Rice Bowls recipe. The photograph has no full cooking instructions. It includes canned diced tomatoes with green chiles, and the image does not establish cooking conditions or household allergy suitability. Do not invent a safe substitution.',
+  shoppingNote:'Only choosing the One-Pot Taco Rice version for #55 switches its ten source amounts into Groceries and Pantry. The original broad lottery entry remains unmodified, and no additional ingredient or cooking method is assumed.',
+  sourceNote:'Private Cooking Vault Phase 10D direct image review; the original photo is authoritative for ingredient amounts, not for missing instructions.'
+ }),
+
  'vk-pub-breakfast-sliders-screenshot-001':Object.freeze({
   publicationId:'vk-pub-breakfast-sliders-screenshot-001',
   recipeId:'VK-HH-SAUSAGE-EGG-CHEESE-BREAKFAST-SLIDERS-001',
