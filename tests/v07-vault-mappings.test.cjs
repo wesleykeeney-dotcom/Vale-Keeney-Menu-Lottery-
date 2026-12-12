@@ -20,7 +20,7 @@ test('lottery numbers #4 and #53 map to the correct archived recipe identity',()
   assert.equal(meals.length,100);
   assert.equal(meals[3],'Pepperoni Pizza Grilled Cheese');
   assert.equal(meals[52],'Sausage & Potato Foil Packets');
-  assert.deepEqual(Object.keys(mapping).map(Number).sort((a,b)=>a-b),[0,2,3,5,7,15,19,40,52]);
+  assert.deepEqual(Object.keys(mapping).map(Number).sort((a,b)=>a-b),[0,2,3,5,6,7,8,15,19,30,31,37,40,44,52,58,68,79]);
 });
 
 test('#4 preserves all required recovered shopping quantities for two sandwiches',()=>{
@@ -63,9 +63,9 @@ test('#53 preserves recovered foil packet quantities, no invented servings or mu
   assert.match(notes[52],/do not assume quantities cover five people/);
 });
 
-test('mushroom-containing and unverified variant recipes stay unmapped',()=>{
+test('partial recipes and unresolved variants have no complete legacy template',()=>{
   // Cowboy Casserole's recovered original requires cream of mushroom soup, not yet an approved family version.
-  for(const id of [1,8,11,17,30,31,39,49,80,81,82,83]){
+  for(const id of [1,11,17,39,49,80,81,82,83]){
     assert.equal(mapping[id],undefined,'Do not invent a household mapping for lottery #'+(id+1));
   }
   assert.match(src,/Original image verification pending/);
