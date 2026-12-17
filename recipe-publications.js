@@ -3,6 +3,231 @@
 // receives explicit owner approval for public web distribution.
 // Owner-approved v1.1 publications must remain distinct from protected Vault originals.
 const RECIPE_PUBLICATIONS=Object.freeze({
+ 'vk-pub-pizza-burgers-slow-cooker-default-001':Object.freeze({
+   "publicationId": "vk-pub-pizza-burgers-slow-cooker-default-001",
+   "recipeId": "VK-DIN-SLOWCOOKER-PIZZABURGER-001",
+   "recipeVersionId": "VK-DIN-SLOWCOOKER-PIZZABURGER-001",
+   "publicationAuthorization": "approved-for-public-web",
+   "lotteryIds": [
+     30
+   ],
+   "title": "Slow Cooker Pepperoni Pizza Burgers",
+   "versionType": "owner-selected slow-cooker version",
+   "sourceStatus": "Ingredients and method checked against the archived recipe image.",
+   "ingredientStatus": "complete",
+   "methodStatus": "complete",
+   "householdSubstitutionsResolved": true,
+   "yieldText": "8 servings",
+   "ingredients": [
+     {
+       "name": "Ground beef",
+       "amount": "2 lb",
+       "department": "Meat"
+     },
+     {
+       "name": "Pizza sauce",
+       "amount": "30 oz (two 15 oz jars)",
+       "department": "Canned & Jarred"
+     },
+     {
+       "name": "Sliced pepperoni",
+       "amount": "1/2 cup",
+       "department": "Meat"
+     },
+     {
+       "name": "Shredded mozzarella",
+       "amount": "1 cup",
+       "department": "Dairy"
+     },
+     {
+       "name": "Sliced mozzarella",
+       "amount": "8 slices",
+       "department": "Dairy"
+     },
+     {
+       "name": "Rolls",
+       "amount": "8",
+       "department": "Bakery"
+     }
+   ],
+   "steps": [
+     "Brown and drain the ground beef.",
+     "Put the beef, pizza sauce and halved pepperoni in the slow cooker. Cover and cook on LOW for 3 hours.",
+     "Stir in the shredded mozzarella and cook for another 30 minutes.",
+     "Spoon onto the rolls and top each with a slice of mozzarella."
+   ],
+   "notes": "Use halved pepperoni. The shredded mozzarella goes in after the first 3 hours; cook 30 minutes more."
+ }),
+ 'vk-pub-creamy-beef-shells-skillet-001':Object.freeze({
+   "publicationId": "vk-pub-creamy-beef-shells-skillet-001",
+   "recipeId": "VK-DIN-CREAMY-BEEF-SHELLS-SKILLET-001",
+   "recipeVersionId": "VK-DIN-CREAMY-BEEF-SHELLS-SKILLET-001",
+   "publicationAuthorization": "approved-for-public-web",
+   "lotteryIds": [
+     31
+   ],
+   "title": "Creamy Beef & Shells",
+   "versionType": "photo-verified recipe version",
+   "sourceStatus": "Ingredients and method checked against the archived recipe image.",
+   "ingredientStatus": "complete",
+   "methodStatus": "complete",
+   "householdSubstitutionsResolved": true,
+   "yieldText": "4 servings",
+   "ingredients": [
+     {
+       "name": "Ground beef",
+       "amount": "1 lb (450 g)",
+       "department": "Meat"
+     },
+     {
+       "name": "Onion",
+       "amount": "1 small",
+       "department": "Produce"
+     },
+     {
+       "name": "Garlic",
+       "amount": "2 cloves",
+       "department": "Produce"
+     },
+     {
+       "name": "Beef broth",
+       "amount": "2 cups (500 mL)",
+       "department": "Canned & Jarred"
+     },
+     {
+       "name": "Heavy cream",
+       "amount": "1 cup (240 mL)",
+       "department": "Dairy"
+     },
+     {
+       "name": "Diced tomatoes",
+       "amount": "1 can (14.5 oz)",
+       "department": "Canned & Jarred"
+     },
+     {
+       "name": "Shell pasta",
+       "amount": "2 cups (200 g)",
+       "department": "Pasta"
+     },
+     {
+       "name": "Shredded cheddar",
+       "amount": "1 cup (100 g)",
+       "department": "Dairy"
+     },
+     {
+       "name": "Olive oil",
+       "amount": "1 Tbsp",
+       "department": "Oils"
+     },
+     {
+       "name": "Dried basil",
+       "amount": "1 tsp",
+       "department": "Seasonings"
+     },
+     {
+       "name": "Dried oregano",
+       "amount": "1 tsp",
+       "department": "Seasonings"
+     },
+     {
+       "name": "Salt",
+       "amount": "to taste",
+       "department": "Seasonings"
+     },
+     {
+       "name": "Black pepper",
+       "amount": "to taste",
+       "department": "Seasonings"
+     },
+     {
+       "name": "Parsley",
+       "amount": "to taste",
+       "optional": true
+     }
+   ],
+   "steps": [
+     "Sauté the diced onion and minced garlic in olive oil. Brown the beef and drain.",
+     "Add the broth, cream, diced tomatoes, basil and oregano and bring to a simmer.",
+     "Stir in the shells, cover, and cook 15–20 minutes.",
+     "Stir in the cheddar, season with salt and pepper, and garnish with parsley if desired."
+   ],
+   "notes": "Skillet version. Optional parsley is not added to Groceries."
+ }),
+ 'vk-pub-dr-pepper-pulled-pork-001':Object.freeze({
+   "publicationId": "vk-pub-dr-pepper-pulled-pork-001",
+   "recipeId": "VK-DIN-DR-PEPPER-PULLED-PORK-001",
+   "recipeVersionId": "VK-DIN-DR-PEPPER-PULLED-PORK-001",
+   "publicationAuthorization": "approved-for-public-web",
+   "lotteryIds": [
+     44
+   ],
+   "title": "Slow Cooker Dr Pepper Pulled Pork Sandwiches",
+   "versionType": "photo-verified recipe version",
+   "sourceStatus": "Ingredients and method checked against the archived recipe image.",
+   "ingredientStatus": "complete",
+   "methodStatus": "complete",
+   "householdSubstitutionsResolved": true,
+   "ingredients": [
+     {
+       "name": "Pork roast",
+       "amount": "4 lb",
+       "department": "Meat"
+     },
+     {
+       "name": "Garlic powder",
+       "amount": "1 tsp",
+       "department": "Seasonings"
+     },
+     {
+       "name": "Onion",
+       "amount": "1",
+       "department": "Produce"
+     },
+     {
+       "name": "Onion powder",
+       "amount": "1/2 tsp",
+       "department": "Seasonings"
+     },
+     {
+       "name": "Dr Pepper",
+       "amount": "1 can",
+       "department": "Beverages"
+     },
+     {
+       "name": "Salt",
+       "amount": "to taste",
+       "department": "Seasonings"
+     },
+     {
+       "name": "Black pepper",
+       "amount": "to taste",
+       "department": "Seasonings"
+     },
+     {
+       "name": "BBQ sauce",
+       "amount": "3/4 cup",
+       "department": "Canned & Jarred"
+     },
+     {
+       "name": "Buns",
+       "amount": "count unspecified",
+       "department": "Bakery"
+     },
+     {
+       "name": "Paprika",
+       "amount": "2 tsp",
+       "department": "Seasonings"
+     }
+   ],
+   "steps": [
+     "Mix the powdered seasonings and rub them over the pork roast.",
+     "Place the sliced onion in the slow cooker and set the roast on top. Whisk the Dr Pepper and BBQ sauce together and pour over the roast.",
+     "Cook on HIGH for 4–5 hours.",
+     "Remove the pork, shred it, stir it back into the cooker and serve on buns."
+   ],
+   "notes": "The recipe gives one can of soda, but not its volume, bun count, or yield."
+ }),
+
  'vk-pub-pepperoni-pizza-grilled-cheese-manuscript-001':Object.freeze({
   publicationId:'vk-pub-pepperoni-pizza-grilled-cheese-manuscript-001',
   recipeId:'VK-DIN-PIZZAGRILLEDCHEESE-001',
