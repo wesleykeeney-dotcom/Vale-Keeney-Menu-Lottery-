@@ -15,7 +15,7 @@ const normalized=id=>(templates[id]||[]).map(([section,ingredient,amount])=>({se
 test('household and recovered Vault mappings preserve exact lottery identity',()=>{
   assert.equal(meals[0],'Breakfast Tacos');
   assert.equal(meals[5],'Taco Casserole');
-  assert.deepEqual(Object.keys(templates).map(Number).sort((a,b)=>a-b),[0,2,3,5,7,15,19,40,52]);
+  assert.deepEqual(Object.keys(templates).map(Number).sort((a,b)=>a-b),[0,2,3,5,6,7,8,15,19,30,31,37,40,44,52,58,68,79]);
   assert.equal(normalized(0).length,7);
   assert.equal(normalized(5).length,9);
   assert.equal(meals[3],'Pepperoni Pizza Grilled Cheese');
@@ -51,7 +51,7 @@ test('Taco Casserole standard shopping amounts agree with recovered Vault and co
   assert.ok(!items.some(x=>/about 10 oz|to serve/i.test(x.amount)), 'standard mapping cannot silently use incomplete weeknight amounts');
 });
 test('similar-name variants remain unmapped and Food Wars records are not duplicated in legacy estimates',()=>{
-  for(const id of [1,8,16,80,81,82,83])assert.equal(templates[id],undefined,'lottery #'+(id+1)+' must remain unmapped pending exact recipe check or adaptation approval; public source publications use their own registry');
+  for(const id of [1,16,39,80,81,82,83])assert.equal(templates[id],undefined,'lottery #'+(id+1)+' must remain unmapped pending exact recipe check or adaptation approval; public source publications use their own registry');
   assert.match(grocery,/private Cooking Vault/);
   assert.doesNotMatch(grocery,/drive\.google\.com|docs\.google\.com/,'do not publish private archive URLs in application code');
 });

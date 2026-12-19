@@ -13,10 +13,10 @@ function data(registry){const m=grocery.match(new RegExp('const '+registry+'\\s*
 const full=data('SHOPPING_TEMPLATES'),partial=data('SHOPPING_PARTIAL_TEMPLATES'),notes=data('SHOPPING_RECIPE_NOTES');
 function element(tag,cls,text){return {tag,cls,text,children:[],checked:false,type:'',append(...args){this.children.push(...args)},replaceChildren(...args){this.children=[...args]},setAttribute(k,v){this[k]=v}};}
 
-test('v0.8 protects 84 IDs, all 9 full templates and three source-disclosed partial templates',()=>{
+test('current templates retain the original meal identities and separate all five partial lists',()=>{
  assert.equal(meals.length,100);
- assert.deepEqual(Object.keys(full).map(Number).sort((a,b)=>a-b),[0,2,3,5,7,15,19,40,52]);
- assert.deepEqual(Object.keys(partial).map(Number).sort((a,b)=>a-b),[11,17,49]);
+ assert.deepEqual(Object.keys(full).map(Number).sort((a,b)=>a-b),[0,2,3,5,6,7,8,15,19,30,31,37,40,44,52,58,68,79]);
+ assert.deepEqual(Object.keys(partial).map(Number).sort((a,b)=>a-b),[4,11,17,49,60]);
  assert.equal(meals[11],'Garbage Bread');
  assert.equal(full[11],undefined,'Garbage Bread is not represented as a complete recipe');
  for(const id of Object.keys(partial))assert.equal(full[id],undefined,'full and partial cannot collide');
@@ -40,7 +40,7 @@ test('partial recipe is excluded from pantry scoring while base ingredients rema
   SHOPPING_PARTIAL_TEMPLATES:partial,MEALS:meals,pantryState:{items:['Pizza dough','Ground beef']}});
  vm.runInContext(priority,ctx);
  const rankings=Array.from(vm.runInContext('pantryMealRankings(SHOPPING_TEMPLATES,pantryState.items,MEALS.length)',ctx));
- assert.equal(rankings.length,9);
+ assert.equal(rankings.length,18);
  assert.ok(!rankings.some(x=>x.id===11));
  const rootEl=element('div');
  const pctx=vm.createContext({document:{getElementById:id=>id==='pantryContent'?rootEl:null},

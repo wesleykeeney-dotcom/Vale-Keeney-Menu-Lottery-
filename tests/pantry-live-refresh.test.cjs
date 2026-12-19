@@ -64,7 +64,7 @@ test('Already have button immediately refreshes pantry suggestions without reloa
   const app=setup();
   app.elements.get('pantryExtra').value=' Pizza sauce ';
   app.elements.get('pantryAdd').onclick();
-  assert.equal(app.recommendations().length,2,'pizza sauce now matches Mini Pizza Night and the new grilled-cheese mapping');
+  assert.equal(app.recommendations().length,3,'pizza sauce matches Mini Pizza Night, grilled cheese and the added Pizza Burgers template');
   assert.equal(app.recommendations()[0].children[0].children[0].text,'Mini Pizza Night');
   assert.match(app.recommendations()[0].children[0].children[1].text,/1 of 4/);
   assert.equal(app.recommendations()[1].children[0].children[0].text,'Pepperoni Pizza Grilled Cheese');
