@@ -2,6 +2,9 @@
 // Catalog linkage is deliberately opt-in. A title match does not establish a verified source recipe.
 // Populate only after a Cooking Vault record has been reviewed and approved.
 const RECIPE_LINKS=Object.freeze({
+ 30:Object.freeze({"publicationId":"vk-pub-pizza-burgers-slow-cooker-default-001","recipeVersionId":"VK-DIN-SLOWCOOKER-PIZZABURGER-001"}),
+ 31:Object.freeze({"publicationId":"vk-pub-creamy-beef-shells-skillet-001","recipeVersionId":"VK-DIN-CREAMY-BEEF-SHELLS-SKILLET-001"}),
+ 44:Object.freeze({"publicationId":"vk-pub-dr-pepper-pulled-pork-001","recipeVersionId":"VK-DIN-DR-PEPPER-PULLED-PORK-001"}),
  // Lottery #1: owner-approved household breakfast taco text from the Oct 19–25 weekly packet.
  0:Object.freeze({
   publicationId:'vk-pub-breakfast-tacos-household-001',

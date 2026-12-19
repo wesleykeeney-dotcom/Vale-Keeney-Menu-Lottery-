@@ -24,9 +24,9 @@ function element(tag,cls,text){return {tag,cls,textContent:text,children:[],chec
 
 test('v1.0 full and partial mappings retain the original 84 stable numbers within 100 choices',()=>{
  assert.equal(meals.length,100);
- assert.equal(Object.keys(full).length,9);
- assert.deepEqual(Object.keys(partial).map(Number).sort((a,b)=>a-b),[11,17,49]);
- assert.equal(100-Object.keys(full).length-Object.keys(partial).length,88);
+ assert.equal(Object.keys(full).length,18);
+ assert.deepEqual(Object.keys(partial).map(Number).sort((a,b)=>a-b),[4,11,17,49,60]);
+ assert.equal(100-Object.keys(full).length-Object.keys(partial).length,77);
  assert.equal(meals[17],'Cowboy Casserole');
  assert.equal(meals[49],'Hamburger Potato Casserole');
  for(const key of Object.keys(partial))assert.equal(full[key],undefined,'partial record must never be counted as a complete mapping');
@@ -67,7 +67,7 @@ test('neither mushroom-source partial is scored in pantry recommendations',()=>{
  ctx.full=full;ctx.count=meals.length;
  ctx.pantry=['Lean ground beef','Potatoes','Milk','Sour cream','Frozen tater tots'];
  const ranking=Array.from(vm.runInContext('pantryMealRankings(full,pantry,count)',ctx));
- assert.equal(ranking.length,9);
+ assert.equal(ranking.length,18);
  assert.ok(!ranking.some(x=>x.id===17||x.id===49||x.id===11));
  for(const id of [80,81,82,83])assert.equal(full[id],undefined,'protected Food Wars source has no household map');
 });
@@ -101,5 +101,5 @@ test('new mapping notes do not expose private Vault URLs, ingredient methods, or
  assert.match(grocery,/Original image verification remains pending/);
  assert.match(grocery,/no serving yield established/);
  const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
- assert.match(sw,/vk-lottery-v23/);
+ assert.match(sw,/vk-lottery-v26/);
 });
