@@ -162,7 +162,10 @@ test('merged photo shopping rows retain every published ingredient, amount and o
   assert.match(notes[37], /Optional breadcrumbs: 1\/2 cup/);
   assert.match(notes[68], /Optional shrimp has no stated quantity/);
   assert.match(notes[79], /no additional amount stated/);
-  assert.equal(run('approvedRecipeForLottery(8)'), null, 'ingredient shopping coverage alone supplies no cooking publication');
+  assert.equal(run('approvedRecipeForLottery(8).methodStatus'), 'incomplete');
+  assert.deepEqual(JSON.parse(run('JSON.stringify(publishedShoppingRowsForLottery(8))')), photoRows[8]);
+  assert.equal(run('approvedRecipeForLottery(6).methodStatus'), 'incomplete');
+  assert.deepEqual(JSON.parse(run('JSON.stringify(publishedShoppingRowsForLottery(6))')), photoRows[6]);
   assert.equal(run('approvedRecipeForLottery(37)'), null);
 });
 
@@ -185,23 +188,23 @@ test('chicken-only and meatball-only photo rows retain missing-side warnings and
 test('default grocery coverage and explicitly selected versions are counted without double counting', () => {
   const run = app();
   assert.equal(run('MEALS.length'), 100);
-  assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'), 34);
-  assert.equal(run('Object.keys(RECIPE_LINKS).length - RECIPE_OPT_IN_IDS.length'), 30);
-  assert.equal(run('Object.keys(completeShoppingTemplates()).length'), 42);
+  assert.equal(run('Object.keys(RECIPE_PUBLICATIONS).length'), 40);
+  assert.equal(run('Object.keys(RECIPE_LINKS).length - RECIPE_OPT_IN_IDS.length'), 34);
+  assert.equal(run('Object.keys(completeShoppingTemplates()).length'), 44);
   const partialCount = run('Object.keys(SHOPPING_PARTIAL_TEMPLATES).length');
   assert.equal(partialCount, 5);
-  assert.equal(100 - 42 - partialCount, 53);
+  assert.equal(100 - 44 - partialCount, 51);
   const originalBeefTips = run('JSON.stringify(completeShoppingTemplates()[40])');
-  for (const id of [22,40,51,76]) {
+  for (const id of [18,22,40,51,54,76]) {
     assert.equal(run('recipeLinkFor(' + id + ')'), null);
     assert.equal(run('recipeSetVersionForLottery(' + id + ', RECIPE_LINKS[' + id + '].recipeVersionId)'), true);
     assert.ok(run('approvedRecipeForLottery(' + id + ')'));
   }
-  assert.equal(run('Object.keys(completeShoppingTemplates()).length'), 45, '#41 replaces a template while three other choices gain rows');
+  assert.equal(run('Object.keys(completeShoppingTemplates()).length'), 49, '#41 replaces a template while five other choices gain rows');
   assert.notEqual(run('JSON.stringify(completeShoppingTemplates()[40])'), originalBeefTips);
-  for (const id of [22,40,51,76]) {
+  for (const id of [18,22,40,51,54,76]) {
     assert.equal(run('recipeSetVersionForLottery(' + id + ', null)'), true);
   }
-  assert.equal(run('Object.keys(completeShoppingTemplates()).length'), 42);
+  assert.equal(run('Object.keys(completeShoppingTemplates()).length'), 44);
   assert.equal(run('JSON.stringify(completeShoppingTemplates()[40])'), originalBeefTips);
 });

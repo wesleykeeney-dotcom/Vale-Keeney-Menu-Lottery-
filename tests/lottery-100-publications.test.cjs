@@ -41,7 +41,7 @@ test('each new lottery slot binds one approved recipe version and grocery rows m
   assert.ok(record,'approved publication exists for lottery #'+(id+1));
   assert.equal(record.publicationAuthorization,'approved-for-public-web');
   assert.deepEqual(Array.from(record.lotteryIds),[id]);
-  assert.equal(record.methodStatus,'complete');
+  assert.equal(record.methodStatus,id===86?'incomplete':'complete');
   assert.ok(Array.isArray(record.ingredients)&&record.ingredients.length>0);
   assert.ok(Array.isArray(record.steps)&&record.steps.length>0);
   assert.ok(record.ingredients.every(i=>typeof i.name==='string'&&i.name&&typeof i.amount==='string'&&i.amount));

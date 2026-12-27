@@ -2,6 +2,12 @@
 // Catalog linkage is deliberately opt-in. A title match does not establish a verified source recipe.
 // Populate only after a Cooking Vault record has been reviewed and approved.
 const RECIPE_LINKS=Object.freeze({
+ 67:Object.freeze({"publicationId":"vk-pub-hh-garlic-parm-chicken-thighs-review-20261226","recipeVersionId":"VK-HH-GARLIC-PARM-CHICKEN-THIGHS-REVIEW-20261226"}),
+ 50:Object.freeze({"publicationId":"vk-pub-hh-pizzadillas-review-20261226","recipeVersionId":"VK-HH-PIZZADILLAS-REVIEW-20261226"}),
+ 54:Object.freeze({"publicationId":"vk-pub-one-pot-taco-rice-photo-20261201","recipeVersionId":"VK-DIN-ONE-POT-TACO-RICE-PHOTO-20261201"}),
+ 18:Object.freeze({"publicationId":"vk-pub-sloppy-cheeseburger-pasta-photo-20241103","recipeVersionId":"VK-DIN-CHEESY-SLOPPY-CHEESEBURGER-PASTA-PHOTO-20241103"}),
+ 8:Object.freeze({"publicationId":"vk-pub-garlic-butter-steak-bites-photo-20250531","recipeVersionId":"VK-DIN-GARLICBUTTER-STEAKBITES-PHOTO-20250531"}),
+ 6:Object.freeze({"publicationId":"vk-pub-bacon-mac-cheese-taquitos-photo-20241102","recipeVersionId":"VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102"}),
  30:Object.freeze({"publicationId":"vk-pub-pizza-burgers-slow-cooker-default-001","recipeVersionId":"VK-DIN-SLOWCOOKER-PIZZABURGER-001"}),
  31:Object.freeze({"publicationId":"vk-pub-creamy-beef-shells-skillet-001","recipeVersionId":"VK-DIN-CREAMY-BEEF-SHELLS-SKILLET-001"}),
  44:Object.freeze({"publicationId":"vk-pub-dr-pepper-pulled-pork-001","recipeVersionId":"VK-DIN-DR-PEPPER-PULLED-PORK-001"}),
@@ -69,7 +75,7 @@ const RECIPE_LINKS=Object.freeze({
 // differs from the household's existing lottery choice (ingredients or preparation).
 // #41 also contains mushrooms, unlike its current household planning template.
 // Nothing is substituted until the household deliberately selects that version.
-const RECIPE_OPT_IN_IDS=Object.freeze([22,40,51,76]);
+const RECIPE_OPT_IN_IDS=Object.freeze([18,22,40,51,54,76]);
 const RECIPE_VERSION_KEY='vk-recipe-version-v01';
 function recipeVersionPreferences(){
  try{
@@ -102,7 +108,7 @@ function recipeVariantOptionsForLottery(id){
     record.recipeVersionId!==link.recipeVersionId)return null;
  return [
   {value:'',label:MEALS[id]+' — existing lottery choice (no reviewed recipe linked)'},
-  {value:link.recipeVersionId,label:record.title+' — screenshot alternative'+(id===40?' (contains mushrooms)':'')+
+  {value:link.recipeVersionId,label:record.title+' — screenshot alternative'+(id===40?' (contains mushrooms)':id===54?' (contains canned tomatoes; method not shown)':'')+
    (record.methodStatus==='incomplete'?' (method incomplete)':'')}
  ];
 }
