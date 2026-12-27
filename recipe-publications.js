@@ -3,6 +3,448 @@
 // receives explicit owner approval for public web distribution.
 // Owner-approved v1.1 publications must remain distinct from protected Vault originals.
 const RECIPE_PUBLICATIONS=Object.freeze({
+ "vk-pub-hh-garlic-parm-chicken-thighs-review-20261226":Object.freeze({
+  "publicationId": "vk-pub-hh-garlic-parm-chicken-thighs-review-20261226",
+  "recipeId": "VK-HH-GARLIC-PARM-CHICKEN-THIGHS-REVIEW-20261226",
+  "recipeVersionId": "VK-HH-GARLIC-PARM-CHICKEN-THIGHS-REVIEW-20261226",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    67
+  ],
+  "title": "Garlic Parmesan Chicken Thighs",
+  "versionType": "owner-selected household review version",
+  "sourceStatus": "Saved household recipe formulation; not a transcription of an historical original or a kitchen-tested record.",
+  "ingredientStatus": "complete",
+  "methodStatus": "complete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "4–6 servings",
+  "ingredients": [
+    {
+      "department": "Meat",
+      "name": "Bone-in skin-on chicken thighs",
+      "amount": "6–8"
+    },
+    {
+      "department": "Oils",
+      "name": "Olive oil",
+      "amount": "1 Tbsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Kosher salt",
+      "amount": "1 1/2 tsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Black pepper",
+      "amount": "1 tsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Garlic powder",
+      "amount": "2 tsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Onion powder",
+      "amount": "1 tsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Smoked paprika",
+      "amount": "1 tsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Italian seasoning",
+      "amount": "1 1/2 tsp"
+    },
+    {
+      "department": "Dairy",
+      "name": "Unsalted butter",
+      "amount": "6 Tbsp"
+    },
+    {
+      "department": "Produce",
+      "name": "Garlic",
+      "amount": "5–6 cloves"
+    },
+    {
+      "department": "Dairy",
+      "name": "Grated Parmesan",
+      "amount": "3/4 cup"
+    },
+    {
+      "department": "Produce",
+      "name": "Fresh parsley",
+      "amount": "1 Tbsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Red pepper flakes",
+      "amount": "1/4 tsp",
+      "optional": true
+    },
+    {
+      "department": "Produce",
+      "name": "Lemon juice",
+      "amount": "1–2 tsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    "Dry the chicken thighs. Coat with olive oil, salt, pepper, 1 1/2 tsp garlic powder, onion powder, smoked paprika and 1/2 tsp Italian seasoning.",
+    "Roast skin-side up at 425°F for 30–40 minutes.",
+    "Warm the garlic in the melted butter for 60–90 seconds. Stir in Parmesan, the remaining 1 tsp Italian seasoning and 1/2 tsp garlic powder, parsley and optional flakes and lemon.",
+    "Brush the chicken with the garlic-Parmesan butter and return to the oven for 3–5 minutes. Rest 5–10 minutes."
+  ],
+  "notes": "Bone-in, skin-on household version. Check poultry has reached 165°F internally before serving (food safety check, not part of the historical source). Optional additions and sides are excluded from automatic groceries.",
+  "shoppingNote": "Quantities are retained from the selected household formulation; no scaling. Optional items are not automatically purchased."
+}),
+ "vk-pub-hh-pizzadillas-review-20261226":Object.freeze({
+  "publicationId": "vk-pub-hh-pizzadillas-review-20261226",
+  "recipeId": "VK-HH-PIZZADILLAS-REVIEW-20261226",
+  "recipeVersionId": "VK-HH-PIZZADILLAS-REVIEW-20261226",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    50
+  ],
+  "title": "Pizza Quesadillas (Pizzadillas)",
+  "versionType": "owner-selected household review version",
+  "sourceStatus": "Saved household recipe formulation; not a transcription of an historical original or a kitchen-tested record.",
+  "ingredientStatus": "complete",
+  "methodStatus": "complete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "4–5 servings",
+  "ingredients": [
+    {
+      "department": "Bakery",
+      "name": "Large flour tortillas",
+      "amount": "8"
+    },
+    {
+      "department": "Dairy",
+      "name": "Shredded mozzarella",
+      "amount": "2 cups"
+    },
+    {
+      "department": "Meat",
+      "name": "Pepperoni",
+      "amount": "1 package (size unspecified)"
+    },
+    {
+      "department": "Canned & Jarred",
+      "name": "Pizza sauce",
+      "amount": "1 jar (size unspecified)"
+    },
+    {
+      "department": "Dairy",
+      "name": "Butter or cooking spray",
+      "amount": "1 Tbsp butter or a little spray"
+    },
+    {
+      "department": "Dairy",
+      "name": "Shredded Parmesan",
+      "amount": "1/2 cup",
+      "optional": true
+    },
+    {
+      "department": "Seasonings",
+      "name": "Garlic powder or Italian seasoning",
+      "amount": "as desired",
+      "optional": true
+    }
+  ],
+  "steps": [
+    "Heat a skillet over medium heat. Add mozzarella and pepperoni to half of each tortilla; fold the tortilla over the filling.",
+    "Lightly butter the outside or use a little cooking spray. Cook each side for about 2–3 minutes.",
+    "Use a small amount of pizza sauce in the filling or warm the sauce separately for dipping."
+  ],
+  "notes": "Package and jar sizes are not documented. Parmesan and extra seasonings are optional.",
+  "shoppingNote": "Quantities are retained from the selected household formulation; no scaling. Optional items are not automatically purchased."
+}),
+ "vk-pub-one-pot-taco-rice-photo-20261201":Object.freeze({
+  "publicationId": "vk-pub-one-pot-taco-rice-photo-20261201",
+  "recipeId": "VK-DIN-ONE-POT-TACO-RICE-PHOTO-20261201",
+  "recipeVersionId": "VK-DIN-ONE-POT-TACO-RICE-PHOTO-20261201",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    54
+  ],
+  "title": "One-Pot Taco Rice — Photo Version",
+  "versionType": "explicitly selected original-photo ingredient version; not confirmed Taco Rice Bowls default",
+  "sourceStatus": "Ten original photographed ingredient entries were visually checked. The photo says serves six and cook time 25 minutes but does not show full method or preparation steps.",
+  "ingredientStatus": "complete",
+  "methodStatus": "incomplete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "6 servings",
+  "ingredients": [
+    {
+      "name": "Ground beef",
+      "amount": "1 lb",
+      "department": "Meat"
+    },
+    {
+      "name": "Onion, chopped",
+      "amount": "1 small",
+      "department": "Produce"
+    },
+    {
+      "name": "Garlic, minced",
+      "amount": "3 cloves",
+      "department": "Produce"
+    },
+    {
+      "name": "Taco seasoning",
+      "amount": "1 packet (1 oz)",
+      "department": "Seasonings"
+    },
+    {
+      "name": "Long grain rice",
+      "amount": "1 cup",
+      "department": "Rice & Grains"
+    },
+    {
+      "name": "Diced tomatoes with green chiles",
+      "amount": "1 (14.5 oz) can",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "Beef broth",
+      "amount": "2 cups",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "Corn kernels",
+      "amount": "1 cup",
+      "department": "Produce"
+    },
+    {
+      "name": "Shredded cheddar cheese",
+      "amount": "1 cup",
+      "department": "Dairy"
+    },
+    {
+      "name": "Salt and black pepper",
+      "amount": "to taste",
+      "department": "Seasonings"
+    }
+  ],
+  "steps": [],
+  "notes": "This is the photographed One-Pot Taco Rice, not a documented Taco Rice Bowls recipe. The photograph has no full cooking instructions. It includes canned diced tomatoes with green chiles, and the image does not establish cooking conditions or household allergy suitability. Do not invent a safe substitution.",
+  "shoppingNote": "Only choosing the One-Pot Taco Rice version for #55 switches its ten source amounts into Groceries and Pantry. The original broad lottery entry remains unmodified, and no additional ingredient or cooking method is assumed.",
+  "sourceNote": "Private Cooking Vault Phase 10D direct image review; the original photo is authoritative for ingredient amounts, not for missing instructions."
+}),
+ "vk-pub-sloppy-cheeseburger-pasta-photo-20241103":Object.freeze({
+  "publicationId": "vk-pub-sloppy-cheeseburger-pasta-photo-20241103",
+  "recipeId": "VK-DIN-CHEESY-SLOPPY-CHEESEBURGER-PASTA-PHOTO-20241103",
+  "recipeVersionId": "VK-DIN-CHEESY-SLOPPY-CHEESEBURGER-PASTA-PHOTO-20241103",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    18
+  ],
+  "title": "Cheesy Sloppy Cheeseburger Pasta — Photo Version",
+  "versionType": "owner-approved separately selectable photo-specific recipe; not original Cheeseburger Macaroni",
+  "sourceStatus": "Thirteen ingredient lines and six directions read directly from the original archived photograph on December 1, 2026. Visible Amelia Cooking post is not independently authenticated as the original author.",
+  "ingredientStatus": "complete",
+  "methodStatus": "complete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "4–6 servings",
+  "ingredients": [
+    {
+      "name": "Rotini (or pasta of choice)",
+      "amount": "12 oz",
+      "department": "Pasta"
+    },
+    {
+      "name": "Ground beef",
+      "amount": "1 lb",
+      "department": "Meat"
+    },
+    {
+      "name": "Onion, diced",
+      "amount": "1 small",
+      "department": "Produce"
+    },
+    {
+      "name": "Garlic, minced",
+      "amount": "1 clove",
+      "department": "Produce"
+    },
+    {
+      "name": "Tomato sauce",
+      "amount": "1 can (15 oz)",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "Ketchup",
+      "amount": "1/4 cup",
+      "department": "Condiments"
+    },
+    {
+      "name": "Mustard",
+      "amount": "2 tbsp",
+      "department": "Condiments"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "amount": "2 tbsp",
+      "department": "Condiments"
+    },
+    {
+      "name": "Garlic powder",
+      "amount": "1 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "Onion powder",
+      "amount": "1 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "Salt and pepper",
+      "amount": "to taste",
+      "department": "Seasonings"
+    },
+    {
+      "name": "Shredded cheddar cheese",
+      "amount": "2 cups",
+      "department": "Dairy"
+    },
+    {
+      "name": "Olive oil",
+      "amount": "1 tbsp",
+      "department": "Pantry",
+      "optional": true
+    }
+  ],
+  "steps": [
+    "Cook rotini in salted boiling water according to package directions; drain.",
+    "In a large skillet over medium heat, optionally use olive oil; brown ground beef with diced onion and minced garlic until the beef is cooked and the onion is soft; drain excess fat.",
+    "Add tomato sauce, ketchup, mustard, Worcestershire sauce, garlic powder and onion powder. Simmer on low for 5–7 minutes and season with salt and pepper to taste.",
+    "Mix drained pasta into the meat sauce to coat.",
+    "Sprinkle cheddar on top, cover for 2–3 minutes to melt, or use a broiler for a golden cheese topping.",
+    "Serve hot."
+  ],
+  "notes": "Photographed recipe calls for tomato sauce, ketchup, and cheese; it is a distinct Cheesy Sloppy Cheeseburger Pasta source, not the historical Cheeseburger Macaroni formulation. Original photograph says prep 10 minutes, cook 20 minutes, total 30 minutes. Olive oil is optional. Tomato sauce is cooked in the photographed instructions; no allergy-safe substitution is asserted.",
+  "shoppingNote": "This recipe replaces the broad Cheeseburger Macaroni shopping template ONLY when explicitly selected. The same 12 required photographed ingredient lines feed Groceries and Pantry; optional olive oil remains on the card but is not automatically purchased.",
+  "sourceNote": "Source photograph visually read in Cooking Vault Phase 10B. Original image and private Drive credentials are not distributed. No source-specific recipe/version identity was merged."
+}),
+ "vk-pub-garlic-butter-steak-bites-photo-20250531":Object.freeze({
+  "publicationId": "vk-pub-garlic-butter-steak-bites-photo-20250531",
+  "recipeId": "VK-DIN-GARLICBUTTER-STEAKBITES-PHOTO-20250531",
+  "recipeVersionId": "VK-DIN-GARLICBUTTER-STEAKBITES-PHOTO-20250531",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    8
+  ],
+  "title": "Garlic Butter Steak Bites — Photographed Ingredient Version",
+  "versionType": "owner-approved source-photo ingredient version; distinct from unresolved historical original",
+  "sourceStatus": "Ingredient text visually checked against the original owner-archived photographed recipe panel on December 1, 2026. No cooking method or yield is visible in that photograph; publisher identity is unverified.",
+  "ingredientStatus": "complete",
+  "methodStatus": "incomplete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": null,
+  "ingredients": [
+    {
+      "department": "Meat",
+      "name": "Sirloin steak",
+      "amount": "2 lb"
+    },
+    {
+      "department": "Oils",
+      "name": "Olive oil",
+      "amount": "1 Tbsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Black pepper",
+      "amount": "1/2 tsp"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Salt",
+      "amount": "1/2 tsp"
+    },
+    {
+      "department": "Dairy",
+      "name": "Unsalted butter",
+      "amount": "1/4 cup"
+    },
+    {
+      "department": "Produce",
+      "name": "Garlic",
+      "amount": "5 cloves"
+    },
+    {
+      "department": "Seasonings",
+      "name": "Italian seasoning",
+      "amount": "1/2 tsp"
+    },
+    {
+      "department": "Produce",
+      "name": "Fresh parsley",
+      "amount": "1 Tbsp"
+    }
+  ],
+  "steps": [],
+  "notes": "The source photograph contains eight ingredient measurements but no cooking instructions, heat levels, cooking times, or yield. No recipe method has been inferred or borrowed from another source.",
+  "shoppingNote": "Photo-matched eight-line ingredient list for lottery #9. Groceries and Pantry use these exact amounts. Ingredient coverage does not mean cooking instructions are complete; no family-size scaling has been applied.",
+  "sourceNote": "Distinct owner-approved photo-specific source. The unverified historical Garlic Butter Steak Bites record remains untouched."
+}),
+ "vk-pub-bacon-mac-cheese-taquitos-photo-20241102":Object.freeze({
+  "publicationId": "vk-pub-bacon-mac-cheese-taquitos-photo-20241102",
+  "recipeId": "VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102",
+  "recipeVersionId": "VK-DIN-BACON-MAC-CHEESE-TAQUITOS-PHOTO-20241102",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    6
+  ],
+  "title": "Bacon Mac 'n' Cheese Taquitos — Original Photo",
+  "versionType": "photo-verified exact-title default household recipe",
+  "sourceStatus": "The original owner-archived photo explicitly names Bacon Mac n Cheese Taquitos and shows every ingredient, five cooking stages, six servings, and a 400°F bake. Cooking spray has no numeric amount in the photographed ingredient list.",
+  "ingredientStatus": "complete",
+  "methodStatus": "incomplete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "6 servings",
+  "ingredients": [
+    {
+      "department": "Prepared Foods",
+      "name": "Prepared macaroni and cheese",
+      "amount": "2 cups"
+    },
+    {
+      "department": "Meat",
+      "name": "Cooked bacon",
+      "amount": "4 slices"
+    },
+    {
+      "department": "Bakery",
+      "name": "Small flour tortillas",
+      "amount": "12"
+    },
+    {
+      "department": "Dairy",
+      "name": "Shredded cheddar cheese",
+      "amount": "1 cup"
+    },
+    {
+      "department": "Oils",
+      "name": "Cooking spray",
+      "amount": "amount unspecified"
+    }
+  ],
+  "steps": [
+    "Preheat oven to 400°F (200°C).",
+    "In a bowl, mix macaroni and cheese with crumbled bacon.",
+    "Spoon the mixture onto each tortilla and roll tightly.",
+    "Place seam side down on a baking sheet, spray with cooking spray, and bake 15–20 minutes until golden.",
+    "Serve warm with your favorite dipping sauce."
+  ],
+  "notes": "Original photo states prep time 10 minutes, cooking time 20 minutes, and six servings. Macaroni and cheese is a source-listed prepared ingredient; its component ingredients are NOT specified in this recipe. Favorite dipping sauce is a source suggestion with no quantified ingredient requirement. The archived directions do not specify how to use the listed cheddar. The five recorded stages are retained for review, but the method is incomplete.",
+  "shoppingNote": "Default #7 grocery list follows the source exactly: prepared macaroni and cheese 2 cups, 4 bacon slices, 12 small tortillas, 1 cup cheddar and cooking spray (unmeasured). No additional recipe for macaroni and cheese or dipping sauce has been invented.",
+  "sourceNote": "Exact photographed ingredient text, source-specific version in private Vault Phase 10C; photographed recipe is authoritative, publisher attribution unconfirmed."
+}),
  'vk-pub-pizza-burgers-slow-cooker-default-001':Object.freeze({
    "publicationId": "vk-pub-pizza-burgers-slow-cooker-default-001",
    "recipeId": "VK-DIN-SLOWCOOKER-PIZZABURGER-001",
@@ -604,23 +1046,103 @@ const RECIPE_PUBLICATIONS=Object.freeze({
   shoppingNote:'The potato requirement is one per person. Other required grocery amounts are unspecified and must not be scaled or inferred.',
   sourceNote:'Owner-authorized household cookbook formulation. Approval is not a claim of publisher attribution or independent image-to-text verification.'
  }),
- 'vk-pub-lottery-100-vk-din-cheesesteakhelper-001':Object.freeze({
-  publicationId:'vk-pub-lottery-100-vk-din-cheesesteakhelper-001',
-  recipeId:"VK-DIN-CHEESESTEAKHELPER-001",
-  recipeVersionId:"VK-DIN-CHEESESTEAKHELPER-001",
-  publicationAuthorization:'approved-for-public-web',
-  lotteryIds:[84],
-  title:"Cheese Steak Hamburger Helper",
-  versionType:"owner-approved source-verified recipe",
-  sourceStatus:"Vault source is marked verified against the identified source; original record remains unchanged.",
-  ingredientStatus:'complete',methodStatus:'complete',householdSubstitutionsResolved:true,
-  yieldText:"Not specified",
-  ingredients:Object.freeze([{"name":"ground beef","amount":"1 lb","department":"Meat"},{"name":"onion","amount":"Not specified","department":"Produce"},{"name":"green pepper","amount":"Not specified","department":"Produce"},{"name":"A1 steak sauce","amount":"2 Tbsp","department":"Pantry"},{"name":"beef broth","amount":"1 1/2 cups","department":"Canned & Jarred"},{"name":"milk","amount":"1 1/2 cups","department":"Dairy"},{"name":"tomato sauce","amount":"8 oz","department":"Canned & Jarred"},{"name":"spiral pasta","amount":"2 1/2 cups","department":"Pasta"},{"name":"mozzarella","amount":"2 cups","department":"Dairy"}]),
-  steps:Object.freeze(["Brown the ground beef with onion and green pepper; season with steak seasoning and the source spices.","Add A1, beef broth, milk, tomato sauce, and spiral pasta.","Cook until pasta is tender and the sauce has thickened appropriately.","Finish with mozzarella and allow it to melt before serving."]),
-  notes:"Vault record status: verified_complete. Amounts not stated in the record are shown as Not specified.",
-  shoppingNote:"Lottery #85; ingredients and amounts are reproduced from the approved Vault version. Amounts not documented remain Not specified; no scaling.",
-  sourceNote:"Owner-authorized public version of the existing Vault recipe."
- }),
+ "vk-pub-lottery-100-vk-din-cheesesteakhelper-001":Object.freeze({
+  "publicationId": "vk-pub-lottery-100-vk-din-cheesesteakhelper-001",
+  "recipeId": "VK-DIN-CHEESESTEAKHELPER-001",
+  "recipeVersionId": "VK-DIN-CHEESESTEAKHELPER-001",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    84
+  ],
+  "title": "Cheese Steak Hamburger Helper",
+  "versionType": "owner-approved source-verified recipe",
+  "sourceStatus": "Vault source is marked verified against the identified source; original record remains unchanged.",
+  "ingredientStatus": "complete",
+  "methodStatus": "complete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "Not specified",
+  "ingredients": [
+    {
+      "name": "ground beef",
+      "amount": "1 lb",
+      "department": "Meat"
+    },
+    {
+      "name": "onion",
+      "amount": "1",
+      "department": "Produce"
+    },
+    {
+      "name": "green pepper",
+      "amount": "1",
+      "department": "Produce"
+    },
+    {
+      "name": "steak seasoning",
+      "amount": "1 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "garlic powder",
+      "amount": "1 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "onion powder",
+      "amount": "1 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "paprika",
+      "amount": "1 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "oregano",
+      "amount": "1/2 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "A1 steak sauce",
+      "amount": "2 Tbsp",
+      "department": "Pantry"
+    },
+    {
+      "name": "beef broth",
+      "amount": "1 1/2 cups",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "milk",
+      "amount": "1 1/2 cups",
+      "department": "Dairy"
+    },
+    {
+      "name": "tomato sauce",
+      "amount": "8 oz",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "spiral pasta",
+      "amount": "2 1/2 cups",
+      "department": "Pasta"
+    },
+    {
+      "name": "mozzarella",
+      "amount": "2 cups",
+      "department": "Dairy"
+    }
+  ],
+  "steps": [
+    "Brown beef in a skillet with the chopped onion and green pepper, drain, then add the five listed seasonings.",
+    "Combine the A1 steak sauce, broth, milk, tomato sauce and dry spiral pasta with the beef.",
+    "Bring to a simmer, lower the heat, cover and cook for approximately 10–15 minutes.",
+    "Mix in half the mozzarella, scatter the rest over the surface and cover until melted."
+  ],
+  "notes": "Ingredient quantities and method details cross-checked against the identified publisher. Yield not specified.",
+  "shoppingNote": "Lottery #85; all five measured seasonings included. No scaling.",
+  "sourceNote": "Existing owner-approved public version; ingredient and method corrections checked against the identified Cooking in the Midwest recipe."
+}),
  'vk-pub-lottery-100-vk-din-maplesoysalmon-001':Object.freeze({
   publicationId:'vk-pub-lottery-100-vk-din-maplesoysalmon-001',
   recipeId:"VK-DIN-MAPLESOYSALMON-001",
@@ -638,33 +1160,188 @@ const RECIPE_PUBLICATIONS=Object.freeze({
   shoppingNote:"Lottery #86; ingredients and amounts are reproduced from the approved Vault version. Amounts not documented remain Not specified; no scaling.",
   sourceNote:"Owner-authorized public version of the existing Vault recipe."
  }),
- 'vk-pub-lottery-100-vk-fam-airfryer-nuggets-001':Object.freeze({
-  publicationId:'vk-pub-lottery-100-vk-fam-airfryer-nuggets-001',
-  recipeId:"VK-FAM-AIRFRYER-NUGGETS-001",
-  recipeVersionId:"VK-FAM-AIRFRYER-NUGGETS-001",
-  publicationAuthorization:'approved-for-public-web',
-  lotteryIds:[86],
-  title:"Air-Fryer Chicken Nuggets",
-  versionType:"owner-approved source-verified recipe",
-  sourceStatus:"Family-original formulation; Vault source is marked verified against the preserved family source.",
-  ingredientStatus:'complete',methodStatus:'complete',householdSubstitutionsResolved:true,
-  yieldText:"Not specified",
-  ingredients:Object.freeze([{"name":"chicken","amount":"1 can","department":"Meat"},{"name":"egg","amount":"1","department":"Dairy"},{"name":"pepper-jack or preferred cheese","amount":"1/3 cup","department":"Dairy"},{"name":"salt, pepper and garlic powder","amount":"Not specified","department":"Produce"},{"name":"oil spray","amount":"Not specified","department":"Pantry"}]),
-  steps:Object.freeze(["Combine chicken, egg, cheese and seasonings and form nuggets.","Lightly spray for air frying.","Air fry 8 minutes, flip, then cook another 7 minutes or until safely heated and browned."]),
-  notes:"Vault record status: family_original. Amounts not stated in the record are shown as Not specified.",
-  shoppingNote:"Lottery #87; ingredients and amounts are reproduced from the approved Vault version. Amounts not documented remain Not specified; no scaling.",
-  sourceNote:"Owner-authorized public version of the existing Vault recipe."
- }),
- 'vk-pub-lottery-100-wesleys-booyah-docx-2026':Object.freeze({
-  publicationId:"vk-pub-lottery-100-wesleys-booyah-docx-2026",recipeId:"VK-HH-BOOYAH-REVISED-2026-11-15",recipeVersionId:"VK-HH-BOOYAH-REVISED-2026-11-15",
-  publicationAuthorization:'approved-for-public-web',lotteryIds:[87],
-  title:"Wesley’s Booyah",versionType:'owner-approved household document version',
-  sourceStatus:"Owner-authored revised DOCX, cabbage-free household version; distinct from the locked canonical family recipe.",ingredientStatus:'complete',methodStatus:'complete',householdSubstitutionsResolved:true,
-  yieldText:"10–12 servings; about 4–5 hours",ingredients:Object.freeze([{"name":"Bone-in chicken thighs and drumsticks","amount":"3–4 lb","department":"Meat"},{"name":"Beef chuck, large chunks","amount":"1½ lb","department":"Meat"},{"name":"Chicken broth","amount":"10 cups","department":"Canned & Jarred"},{"name":"Bay leaves","amount":"2","department":"Seasonings"},{"name":"Worcestershire sauce","amount":"1 Tbsp","department":"Pantry"},{"name":"Kosher salt","amount":"1½ tsp, plus more to taste","department":"Seasonings"},{"name":"Black pepper","amount":"1 tsp","department":"Seasonings"},{"name":"Yellow onion, diced","amount":"1 large","department":"Produce"},{"name":"Carrots, sliced","amount":"5","department":"Produce"},{"name":"Celery stalks, sliced","amount":"4","department":"Produce"},{"name":"Red or Yukon Gold potatoes, cubed","amount":"2 lb","department":"Produce"},{"name":"Garlic, minced","amount":"3 cloves","department":"Produce"},{"name":"Diced tomatoes","amount":"1 can (14.5 oz)","department":"Canned & Jarred"},{"name":"Cut green beans","amount":"1 cup","department":"Produce"},{"name":"Corn","amount":"1 cup","department":"Produce"},{"name":"Peas","amount":"1 cup","department":"Produce"},{"name":"Soy sauce","amount":"2 tsp","department":"Pantry"},{"name":"Lemon juice","amount":"1 Tbsp, plus more if needed","department":"Produce"},{"name":"Chicken Better Than Bouillon","amount":"1–2 tsp, only if needed","department":"Canned & Jarred"},{"name":"Salt and black pepper","amount":"to taste","department":"Seasonings"}]),steps:Object.freeze(["Put beef, broth, half the onion, bay leaves, Worcestershire, salt and pepper in a large stockpot. Bring just to a boil, reduce to a gentle simmer, and cook 30 minutes.","Add chicken. Partially cover and gently simmer 1–1½ hours, until chicken pulls easily from the bone and beef is becoming tender.","Remove meats and cool enough to handle. Discard chicken skin and bones; shred chicken and cut or pull beef into bite-sized pieces. Reserve broth.","Add remaining onion, carrots, celery, potatoes, garlic and tomatoes to broth. Simmer 30–40 minutes until vegetables begin to soften.","Return chicken and beef. Add green beans and corn. Simmer gently 45–60 minutes; some potatoes should break down and thicken the stew.","Add peas for the final 10 minutes.","Remove bay leaves. Stir in soy sauce and lemon juice. Taste; add bouillon 1 tsp at a time only if needed, then adjust salt, pepper or lemon."]),
-  notes:'Household document version. Canonical Vault source record remains unchanged. Quantities not supplied by the document are shown as Not specified.',
-  shoppingNote:"Lottery #88; household document amounts retained as written; no scaling or inferred quantities.",
-  sourceNote:"Owner-authored revised DOCX, cabbage-free household version; distinct from the locked canonical family recipe."
- }),
+ "vk-pub-lottery-100-vk-fam-airfryer-nuggets-001":Object.freeze({
+  "publicationId": "vk-pub-lottery-100-vk-fam-airfryer-nuggets-001",
+  "recipeId": "VK-FAM-AIRFRYER-NUGGETS-001",
+  "recipeVersionId": "VK-FAM-AIRFRYER-NUGGETS-001",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    86
+  ],
+  "title": "Air-Fryer Chicken Nuggets",
+  "versionType": "owner-approved source-verified recipe",
+  "sourceStatus": "Family-original formulation; Vault source is marked verified against the preserved family source.",
+  "ingredientStatus": "complete",
+  "methodStatus": "incomplete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "Not specified",
+  "ingredients": [
+    {
+      "name": "canned chicken",
+      "amount": "1 can",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "egg",
+      "amount": "1",
+      "department": "Dairy"
+    },
+    {
+      "name": "pepper-jack or preferred cheese",
+      "amount": "1/3 cup",
+      "department": "Dairy"
+    },
+    {
+      "name": "salt, pepper and garlic powder",
+      "amount": "Not specified",
+      "department": "Seasonings"
+    },
+    {
+      "name": "oil spray",
+      "amount": "Not specified",
+      "department": "Pantry"
+    }
+  ],
+  "steps": [
+    "Combine chicken, egg, cheese and seasonings and form nuggets.",
+    "Lightly spray for air frying.",
+    "Air fry 8 minutes, flip, then cook another 7 minutes or until safely heated and browned."
+  ],
+  "notes": "Vault family-original record retained. Photo gives 8 minutes plus 7 minutes after flipping, but no air-fryer temperature, can weight or yield. Method is incomplete; do not infer missing settings.",
+  "shoppingNote": "Lottery #87; ingredients and amounts are reproduced from the approved Vault version. Amounts not documented remain Not specified; no scaling.",
+  "sourceNote": "Owner-authorized public version of the existing Vault recipe."
+}),
+ "vk-pub-lottery-100-wesleys-booyah-docx-2026":Object.freeze({
+  "publicationId": "vk-pub-lottery-100-wesleys-booyah-docx-2026",
+  "recipeId": "VK-HH-BOOYAH-REVISED-2026-11-15",
+  "recipeVersionId": "VK-HH-BOOYAH-REVISED-2026-11-15",
+  "publicationAuthorization": "approved-for-public-web",
+  "lotteryIds": [
+    87
+  ],
+  "title": "Wesley’s Booyah",
+  "versionType": "owner-approved household document version",
+  "sourceStatus": "Owner-authored revised DOCX, cabbage-free household version; distinct from the locked canonical family recipe.",
+  "ingredientStatus": "complete",
+  "methodStatus": "complete",
+  "householdSubstitutionsResolved": true,
+  "yieldText": "10–12 servings; about 4–5 hours",
+  "ingredients": [
+    {
+      "name": "Bone-in chicken thighs and drumsticks",
+      "amount": "3–4 lb",
+      "department": "Meat"
+    },
+    {
+      "name": "Beef chuck, large chunks",
+      "amount": "1½ lb",
+      "department": "Meat"
+    },
+    {
+      "name": "Chicken broth",
+      "amount": "10 cups",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "Bay leaves",
+      "amount": "2",
+      "department": "Seasonings"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "amount": "1 Tbsp",
+      "department": "Pantry"
+    },
+    {
+      "name": "Kosher salt",
+      "amount": "1½ tsp, plus more to taste",
+      "department": "Seasonings"
+    },
+    {
+      "name": "Black pepper",
+      "amount": "1 tsp",
+      "department": "Seasonings"
+    },
+    {
+      "name": "Yellow onion, diced",
+      "amount": "1 large",
+      "department": "Produce"
+    },
+    {
+      "name": "Carrots, sliced",
+      "amount": "5",
+      "department": "Produce"
+    },
+    {
+      "name": "Celery stalks, sliced",
+      "amount": "4",
+      "department": "Produce"
+    },
+    {
+      "name": "Red or Yukon Gold potatoes, cubed",
+      "amount": "2 lb",
+      "department": "Produce"
+    },
+    {
+      "name": "Garlic, minced",
+      "amount": "3 cloves",
+      "department": "Produce"
+    },
+    {
+      "name": "Diced tomatoes",
+      "amount": "1 can (14.5 oz)",
+      "department": "Canned & Jarred"
+    },
+    {
+      "name": "Cut green beans",
+      "amount": "1 cup",
+      "department": "Produce"
+    },
+    {
+      "name": "Corn",
+      "amount": "1 cup",
+      "department": "Produce"
+    },
+    {
+      "name": "Peas",
+      "amount": "1 cup",
+      "department": "Produce"
+    },
+    {
+      "name": "Soy sauce",
+      "amount": "2 tsp",
+      "department": "Pantry"
+    },
+    {
+      "name": "Lemon juice",
+      "amount": "1 Tbsp, plus more if needed",
+      "department": "Produce"
+    },
+    {
+      "name": "Chicken Better Than Bouillon",
+      "amount": "1–2 tsp, only if needed",
+      "department": "Canned & Jarred",
+      "optional": true
+    },
+    {
+      "name": "Salt and black pepper",
+      "amount": "to taste",
+      "department": "Seasonings"
+    }
+  ],
+  "steps": [
+    "Put beef, broth, half the onion, bay leaves, Worcestershire, salt and pepper in a large stockpot. Bring just to a boil, reduce to a gentle simmer, and cook 30 minutes.",
+    "Add chicken. Partially cover and gently simmer 1–1½ hours, until chicken pulls easily from the bone and beef is becoming tender.",
+    "Remove meats and cool enough to handle. Discard chicken skin and bones; shred chicken and cut or pull beef into bite-sized pieces. Reserve broth.",
+    "Add remaining onion, carrots, celery, potatoes, garlic and tomatoes to broth. Simmer 30–40 minutes until vegetables begin to soften.",
+    "Return chicken and beef. Add green beans and corn. Simmer gently 45–60 minutes; some potatoes should break down and thicken the stew.",
+    "Add peas for the final 10 minutes.",
+    "Remove bay leaves. Stir in soy sauce and lemon juice. Taste; add bouillon 1 tsp at a time only if needed, then adjust salt, pepper or lemon."
+  ],
+  "notes": "Household document version. Canonical Vault source record remains unchanged. Quantities not supplied by the document are shown as Not specified.",
+  "shoppingNote": "Lottery #88; household document amounts retained without scaling. Better Than Bouillon is conditional and excluded from automatic grocery purchases.",
+  "sourceNote": "Owner-authored revised DOCX, cabbage-free household version; distinct from the locked canonical family recipe."
+}),
  'vk-pub-lottery-100-wesleys-kentucky-burgoo-docx-2026':Object.freeze({
   publicationId:"vk-pub-lottery-100-wesleys-kentucky-burgoo-docx-2026",recipeId:"VK-HH-KENTUCKY-BURGOO-REVISED-2026-11-15",recipeVersionId:"VK-HH-KENTUCKY-BURGOO-REVISED-2026-11-15",
   publicationAuthorization:'approved-for-public-web',lotteryIds:[88],
